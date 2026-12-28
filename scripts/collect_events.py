@@ -32,8 +32,13 @@ USER_AGENT = (
     "Chrome/125.0.0.0 Safari/537.36"
 )
 
-# Targeted Korean queries tailored to food gifticons, cash/vouchers, and public/simple surveys & quizzes
+# Targeted Korean queries tailored to guaranteed rewards first, plus food gifticons, cash/vouchers, and public surveys/quizzes
 NAVER_BLOG_QUERIES = [
+    "전원 증정 이벤트 기프티콘 상품권",
+    "100% 지급 이벤트 기프티콘 네이버페이",
+    "참여자 전원 이벤트 기프티콘 설문 퀴즈",
+    "선착순 기프티콘 상품권 이벤트",
+    "꽝없는 이벤트 기프티콘 네이버페이",
     "공공기관 무로그인 이벤트 기프티콘",
     "설문조사 이벤트 기프티콘 상품권",
     "만족도 조사 이벤트 기프티콘",
@@ -47,16 +52,15 @@ NAVER_BLOG_QUERIES = [
     "스타벅스 기프티콘 이벤트 구글폼 네이버폼",
     "로그인 없이 응모 이벤트 기프티콘",
     "초성퀴즈 이벤트 기프티콘 상품권",
-    "공공데이터 수요조사 이벤트 기프티콘",
 ]
 
 GOOGLE_NEWS_QUERIES = [
+    "전원 증정 이벤트 기프티콘 OR 상품권 when:2d",
+    "선착순 이벤트 기프티콘 OR 상품권 when:2d",
     "설문조사 이벤트 기프티콘 when:2d",
     "퀴즈 이벤트 기프티콘 OR 상품권 when:2d",
-    "만족도 조사 이벤트 기프티콘 OR 상품권 when:2d",
     "지자체 이벤트 상품권 OR 기프티콘 when:2d",
-    "편의점 상품권 OR 커피 쿠폰 이벤트 추첨 when:2d",
-    "네이버페이 추첨 이벤트 퀴즈 OR 설문 when:2d",
+    "네이버페이 이벤트 지급 OR 추첨 when:2d",
 ]
 
 # Hard exclusion keywords (spam, paid, referral, winner announcement, high-effort)
@@ -98,6 +102,13 @@ HARD_EXCLUDE_TITLE = [
     "판매합니다",
     "양도합니다",
     "삽니다",
+    "고향사랑기부",
+    "연말정산",
+    "답례품",
+    "세액공제",
+    "100원쿠폰",
+    "100원 쿠폰",
+    "멤버십 1개월",
 ]
 
 HARD_EXCLUDE_BODY = [
@@ -531,13 +542,47 @@ def extract_prizes(text: str) -> list[str]:
 
 
 def extract_winner_count(text: str) -> str:
-    if re.search(r"전원\s*(?:증정|지급|제공)|100%\s*(?:증정|지급)", text):
+    if re.search(r"전원\s*(?:증정|지급|제공|당첨)|100%\s*(?:증정|지급|당첨)|참여자\s*전원|응모자\s*전원|무조건\s*(?:증정|지급)|꽝\s*없는", text):
         return "전원 증정"
     m = re.search(r"(?:총\s*|선착순\s*|추첨\s*)?(\d{1,4}(?:,\d{3})?)\s*명", text)
     if m:
         prefix = "선착순 " if "선착순" in m.group(0) else ""
         return f"{prefix}{m.group(1)}명"
     return ""
+
+
+def detect_reward_type(title: str, body: str) -> tuple[str, int, str]:
+    """Classify payout certainty: guaranteed (3) > first_come (2) > lottery (1)."""
+    guaranteed_strong = (
+        r"(?:참여자|응모자|설문자|가입자|방문자|누구나)?\s*전원\s*(?:증정|지급|제공|당첨|선물|받|~)|"
+        r"전원\s*(?:증정|지급|제공|당첨)|"
+        r"100%\s*(?:증정|지급|당첨|제공|받)|"
+        r"무조건\s*(?:증정|지급|제공|받|당첨)|"
+        r"꽝\s*없는|꽝없는|"
+        r"참여만\s*해도\s*(?:100%|전원|지급|증정|받)|"
+        r"확정\s*(?:지급|증정)"
+    )
+    first_come_pat = r"선착순|선착\s*\d+\s*명|선착\s*마감|예산\s*소진\s*시"
+    title_has_guaranteed = bool(re.search(guaranteed_strong, title))
+    title_has_first_come = bool(re.search(first_come_pat, title))
+    title_has_lottery = bool(re.search(r"추첨|\d+\s*명\s*(?:추첨|증정|지급)", title))
+
+    # 1. Explicit title signals take priority (most reliable)
+    if title_has_guaranteed:
+        return "guaranteed", 3, "💯 확정 지급 (전원/100%)"
+    if title_has_first_come and not title_has_lottery:
+        return "first_come", 2, "🏃 선착순 지급"
+    if title_has_lottery:
+        return "lottery", 1, "🎲 추첨 지급"
+
+    # 2. Check body text carefully (exclude "추첨권 전원" / "당첨 시 즉시 지급" false positives)
+    body_scope = body[:1600]
+    cleaned_body = re.sub(r"(?:추첨권|응모권|당첨\s*시|당첨자)[^\n.]{0,18}(?:전원|지급|증정)", "", body_scope)
+    if re.search(guaranteed_strong, cleaned_body):
+        return "guaranteed", 3, "💯 확정 지급 (전원/100%)"
+    if re.search(first_come_pat, cleaned_body):
+        return "first_come", 2, "🏃 선착순 지급"
+    return "lottery", 1, "🎲 추첨 지급"
 
 
 def extract_quiz_hint(body: str) -> str:
@@ -711,6 +756,7 @@ def analyze_and_filter(raw: dict[str, Any], target_dt: datetime) -> dict[str, An
 
     prizes = extract_prizes(f"{title}\n{body[:1200]}")
     winner_count = extract_winner_count(f"{title}\n{body[:1200]}")
+    reward_type, reward_rank, reward_label = detect_reward_type(title, body)
     quiz_hint = extract_quiz_hint(body)
     summary = build_summary(body, raw["summary_raw"], title)
 
@@ -737,6 +783,9 @@ def analyze_and_filter(raw: dict[str, Any], target_dt: datetime) -> dict[str, An
         "is_roundup": is_roundup,
         "prizes": prizes,
         "winner_count": winner_count,
+        "reward_type": reward_type,
+        "reward_rank": reward_rank,
+        "reward_label": reward_label,
         "deadline": deadline_str,
         "days_left": days_left,
         "categories": categories,
@@ -758,10 +807,10 @@ def normalize_title_tokens(title: str) -> set[str]:
 
 
 def deduplicate_events(events: list[dict[str, Any]]) -> list[dict[str, Any]]:
-    # Sort highest simplicity score first, then direct form presence, then latest
+    # Prioritize guaranteed -> first-come -> lottery, then highest simplicity score, then direct form
     ranked = sorted(
         events,
-        key=lambda e: (e["simplicity_score"], 1 if e["has_direct_form"] else 0, e["published_at"]),
+        key=lambda e: (e.get("reward_rank", 1), e["simplicity_score"], 1 if e["has_direct_form"] else 0, e["published_at"]),
         reverse=True,
     )
     kept: list[dict[str, Any]] = []
@@ -802,7 +851,7 @@ def deduplicate_events(events: list[dict[str, Any]]) -> list[dict[str, Any]]:
 def sort_events(events: list[dict[str, Any]]) -> list[dict[str, Any]]:
     return sorted(
         events,
-        key=lambda e: (e["simplicity_score"], 1 if e["has_direct_form"] else 0, e["published_at"]),
+        key=lambda e: (e.get("reward_rank", 1), e["simplicity_score"], 1 if e["has_direct_form"] else 0, e["published_at"]),
         reverse=True,
     )
 
@@ -810,6 +859,8 @@ def sort_events(events: list[dict[str, Any]]) -> list[dict[str, Any]]:
 def compute_stats(events: list[dict[str, Any]]) -> dict[str, int]:
     return {
         "total": len(events),
+        "guaranteed": sum(1 for e in events if e.get("reward_type") == "guaranteed"),
+        "first_come": sum(1 for e in events if e.get("reward_type") == "first_come"),
         "ultra_simple": sum(1 for e in events if e["simplicity_tier"] == "ultra_simple"),
         "with_direct_form": sum(1 for e in events if e["has_direct_form"]),
         "food_gifticon": sum(1 for e in events if "food_gifticon" in e["categories"]),

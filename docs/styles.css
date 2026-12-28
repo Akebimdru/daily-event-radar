@@ -498,6 +498,36 @@ html, body {
   border-radius: 999px;
 }
 
+.toggle-chip.highlight-chip {
+  background: var(--emerald-soft);
+  border-color: var(--emerald);
+  color: var(--emerald);
+}
+
+.event-card.is-guaranteed {
+  border-left: 4px solid var(--emerald);
+}
+
+.event-card.is-first-come {
+  border-left: 4px solid var(--amber);
+}
+
+.badge-guaranteed {
+  background: var(--emerald);
+  color: #ffffff;
+}
+
+.badge-first-come {
+  background: var(--amber);
+  color: #ffffff;
+}
+
+.badge-lottery {
+  background: var(--surface-subtle);
+  color: var(--text-muted);
+  border: 1px solid var(--border);
+}
+
 .badge-ultra { background: var(--emerald-soft); color: var(--emerald); }
 .badge-simple { background: var(--blue-soft); color: var(--blue); }
 .badge-check { background: var(--amber-soft); color: var(--amber); }

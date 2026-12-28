@@ -12,13 +12,15 @@
     editionsIndex: [],
     activeTab: "window", // "window" | "realtime"
     category: "all",
+    onlyGuaranteed: false,
+    onlyNonLottery: false,
     onlyUltra: false,
     onlyDirectForm: false,
     onlyClosingSoon: false,
     onlySaved: false,
     hideDone: false,
     search: "",
-    sort: "recommended",
+    sort: "guaranteed",
     doneMap: loadJSON(STORAGE_KEYS.done, {}),
     savedMap: loadJSON(STORAGE_KEYS.saved, {}),
     dismissedMap: loadJSON(STORAGE_KEYS.dismissed, {}),
@@ -143,13 +145,17 @@
 
     const activeEvents = currentEventsList();
     const total = activeEvents.length;
+    const guaranteedCount = activeEvents.filter((e) => e.reward_type === "guaranteed").length;
+    const firstComeCount = activeEvents.filter((e) => e.reward_type === "first_come").length;
     const ultra = activeEvents.filter((e) => e.simplicity_tier === "ultra_simple").length;
     const withForms = activeEvents.filter((e) => e.has_direct_form).length;
     const doneToday = activeEvents.filter((e) => Boolean(state.doneMap[e.id])).length;
     const totalDoneAllTime = Object.keys(state.doneMap).length;
 
-    $("statTotal").textContent = String(total);
+    $("statGuaranteed").textContent = String(guaranteedCount + firstComeCount);
+    $("statGuaranteedSub").textContent = `전원확정 ${guaranteedCount} · 선착순 ${firstComeCount}`;
     $("statUltra").textContent = String(ultra);
+    $("statTotalSub").textContent = `전체 ${total}건 중 초간단`;
     $("statForms").textContent = String(withForms);
     $("statDone").textContent = `${doneToday} / ${total}`;
     $("statMonthly").textContent = `누적 ${totalDoneAllTime}건`;
@@ -164,6 +170,8 @@
     const filtered = list.filter((ev) => {
       if (state.dismissedMap[ev.id]) return false;
       if (state.category !== "all" && !(ev.categories || []).includes(state.category)) return false;
+      if (state.onlyGuaranteed && ev.reward_type !== "guaranteed") return false;
+      if (state.onlyNonLottery && ev.reward_type !== "guaranteed" && ev.reward_type !== "first_come") return false;
       if (state.onlyUltra && ev.simplicity_tier !== "ultra_simple") return false;
       if (state.onlyDirectForm && !ev.has_direct_form) return false;
       if (state.onlyClosingSoon && !(ev.days_left >= 0 && ev.days_left <= 2)) return false;
@@ -174,6 +182,7 @@
           ev.title,
           ev.summary,
           ev.source_name,
+          ev.reward_label,
           ...(ev.prizes || []),
           ...(ev.required_info || []),
         ]
@@ -188,10 +197,20 @@
     if (state.sort === "latest") {
       sorted.sort((a, b) => (b.published_at || "").localeCompare(a.published_at || ""));
     } else if (state.sort === "deadline") {
-      sorted.sort((a, b) => (a.days_left ?? 99) - (b.days_left ?? 99) || b.simplicity_score - a.simplicity_score);
-    } else {
+      sorted.sort((a, b) => (a.days_left ?? 99) - (b.days_left ?? 99) || (b.reward_rank ?? 1) - (a.reward_rank ?? 1) || b.simplicity_score - a.simplicity_score);
+    } else if (state.sort === "recommended") {
       sorted.sort(
         (a, b) =>
+          (b.simplicity_score - a.simplicity_score) ||
+          ((b.reward_rank ?? 1) - (a.reward_rank ?? 1)) ||
+          (Number(b.has_direct_form) - Number(a.has_direct_form)) ||
+          (b.published_at || "").localeCompare(a.published_at || "")
+      );
+    } else {
+      // guaranteed-first (default): guaranteed (3) > first_come (2) > lottery (1), then simplicity score
+      sorted.sort(
+        (a, b) =>
+          ((b.reward_rank ?? 1) - (a.reward_rank ?? 1)) ||
           (b.simplicity_score - a.simplicity_score) ||
           (Number(b.has_direct_form) - Number(a.has_direct_form)) ||
           (b.published_at || "").localeCompare(a.published_at || "")
@@ -240,6 +259,26 @@
       .map((ev) => {
         const isDone = Boolean(state.doneMap[ev.id]);
         const isSaved = Boolean(state.savedMap[ev.id]);
+        const rewardType = ev.reward_type || "lottery";
+        const rewardBadgeClass =
+          rewardType === "guaranteed"
+            ? "badge-guaranteed"
+            : rewardType === "first_come"
+              ? "badge-first-come"
+              : "badge-lottery";
+        const rewardLabel =
+          ev.reward_label ||
+          (rewardType === "guaranteed"
+            ? "💯 확정 지급 (전원/100%)"
+            : rewardType === "first_come"
+              ? "🏃 선착순 지급"
+              : "🎲 추첨 지급");
+        const rewardCardClass =
+          rewardType === "guaranteed"
+            ? "is-guaranteed"
+            : rewardType === "first_come"
+              ? "is-first-come"
+              : "";
         const tierClass =
           ev.simplicity_tier === "ultra_simple"
             ? "badge-ultra"
@@ -293,9 +332,10 @@
             : "";
 
         return `
-          <article class="event-card ${isDone ? "is-done" : ""}" data-id="${escapeHTML(ev.id)}">
+          <article class="event-card ${rewardCardClass} ${isDone ? "is-done" : ""}" data-id="${escapeHTML(ev.id)}">
             <div class="card-top">
               <div class="badge-row">
+                <span class="badge ${rewardBadgeClass}">${escapeHTML(rewardLabel)}</span>
                 <span class="badge ${tierClass}">${escapeHTML(ev.simplicity_label)}</span>
                 <span class="badge ${deadlineClass}">⏰ ${escapeHTML(ev.deadline)}</span>
                 ${ev.is_roundup ? '<span class="badge badge-roundup">📦 다중 모음글</span>' : ""}
@@ -445,6 +485,14 @@
       });
     });
 
+    $("onlyGuaranteed").addEventListener("change", (e) => {
+      state.onlyGuaranteed = e.target.checked;
+      renderEvents();
+    });
+    $("onlyNonLottery").addEventListener("change", (e) => {
+      state.onlyNonLottery = e.target.checked;
+      renderEvents();
+    });
     $("onlyUltra").addEventListener("change", (e) => {
       state.onlyUltra = e.target.checked;
       renderEvents();

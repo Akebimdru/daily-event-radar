@@ -3,7 +3,7 @@ $RepoRoot = Split-Path -Parent $PSScriptRoot
 Set-Location $RepoRoot
 
 Write-Host "[1/3] Collecting daily events (07:00 ~ next day 06:59 KST)..."
-python scripts/collect_events.py --output-dir docs/data --max-posts 180
+python scripts/collect_events.py --output-dir docs/data --max-posts 200
 if ($LASTEXITCODE -ne 0) {
     throw "Event collection failed with exit code $LASTEXITCODE"
 }

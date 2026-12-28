@@ -48,15 +48,15 @@
 
       <!-- KPI Cards -->
       <div class="stats-grid">
-        <div class="stat-card">
-          <span class="stat-label">오늘 수집 이벤트</span>
-          <strong id="statTotal" class="stat-value">0</strong>
-          <span class="stat-sub">단순 참여 필터 통과</span>
-        </div>
         <div class="stat-card accent-emerald">
+          <span class="stat-label">💯 확정·선착순 지급</span>
+          <strong id="statGuaranteed" class="stat-value">0</strong>
+          <span id="statGuaranteedSub" class="stat-sub">전원확정 0 · 선착순 0</span>
+        </div>
+        <div class="stat-card">
           <span class="stat-label">⚡ 초간단 (이름·번호)</span>
           <strong id="statUltra" class="stat-value">0</strong>
-          <span class="stat-sub">무로그인·구글/네이버폼</span>
+          <span id="statTotalSub" class="stat-sub">전체 0건 중 필터 통과</span>
         </div>
         <div class="stat-card accent-amber">
           <span class="stat-label">🔗 바로 응모 폼</span>
@@ -87,6 +87,14 @@
 
       <div class="filter-controls-row">
         <div class="toggle-group">
+          <label class="toggle-chip highlight-chip">
+            <input type="checkbox" id="onlyGuaranteed" />
+            <span>💯 확정 지급만</span>
+          </label>
+          <label class="toggle-chip">
+            <input type="checkbox" id="onlyNonLottery" />
+            <span>🏃 확정+선착순만</span>
+          </label>
           <label class="toggle-chip">
             <input type="checkbox" id="onlyUltra" />
             <span>⚡ 초간단만</span>
@@ -118,7 +126,8 @@
             aria-label="이벤트 검색"
           />
           <select id="sortSelect" class="sort-select" aria-label="정렬 기준">
-            <option value="recommended">초간단 추천순</option>
+            <option value="guaranteed">💯 확정 지급 우선순</option>
+            <option value="recommended">⚡ 초간단 추천순</option>
             <option value="latest">최신 등록순</option>
             <option value="deadline">마감 임박순</option>
           </select>

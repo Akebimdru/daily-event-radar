@@ -438,14 +438,113 @@
     await loadEdition("data/latest.json");
   }
 
-  function openProfileModal() {
+  function formatPhoneHyphen(raw) {
+    const d = String(raw || "").replace(/\D/g, "");
+    if (d.length === 11) return `${d.slice(0, 3)}-${d.slice(3, 7)}-${d.slice(7)}`;
+    if (d.length === 10) return `${d.slice(0, 3)}-${d.slice(3, 6)}-${d.slice(6)}`;
+    return String(raw || "").trim();
+  }
+
+  function buildBookmarkletCode(profile) {
+    const data = {
+      name: (profile.name || "").trim(),
+      phone: formatPhoneHyphen(profile.phone || ""),
+      digits: (profile.phone || "").replace(/\D/g, ""),
+      email: (profile.email || "").trim(),
+      comment: (profile.comment || "").trim(),
+    };
+
+    const payload = JSON.stringify(data);
+    // Self-contained autofill helper: fills ONLY empty name/phone/email/comment fields.
+    // Never clicks submit buttons and never checks privacy/marketing consent boxes.
+    const fnBody = `(function(){
+      var P=${payload};
+      if(!P.name&&!P.digits&&!P.email){alert("먼저 아침 7시 줍줍 레이더에서 내 응모 정보를 저장한 뒤 북마클릿을 다시 만들어 주세요.");return;}
+      var p1=P.digits.slice(0,3),p2=P.digits.length===11?P.digits.slice(3,7):P.digits.slice(3,6),p3=P.digits.length===11?P.digits.slice(7,11):P.digits.slice(6,10);
+      function setVal(el,val){
+        if(!val||el.value&&el.value.trim().length>0)return false;
+        var proto=el.tagName==="TEXTAREA"?HTMLTextAreaElement.prototype:HTMLInputElement.prototype;
+        var desc=Object.getOwnPropertyDescriptor(proto,"value");
+        if(desc&&desc.set){desc.set.call(el,val);}else{el.value=val;}
+        el.dispatchEvent(new Event("input",{bubbles:true}));
+        el.dispatchEvent(new Event("change",{bubbles:true}));
+        el.dispatchEvent(new Event("blur",{bubbles:true}));
+        el.style.outline="2px solid #0f8a5f";
+        el.style.backgroundColor="rgba(15,138,95,0.08)";
+        return true;
+      }
+      function getHint(el){
+        var parts=[el.name,el.id,el.placeholder,el.getAttribute("aria-label"),el.getAttribute("autocomplete")];
+        if(el.id){var lb=document.querySelector('label[for="'+CSS.escape(el.id)+'"]');if(lb)parts.push(lb.innerText);}
+        var al=el.getAttribute("aria-labelledby");
+        if(al){al.split(/\\s+/).forEach(function(i){var n=document.getElementById(i);if(n)parts.push(n.innerText);});}
+        var box=el.closest('[role="listitem"],.Qr7Oae,.form_item,.question_wrap,.field,fieldset,tr,li,label');
+        if(box){parts.push((box.innerText||"").slice(0,180));}
+        return parts.filter(Boolean).join(" ").toLowerCase();
+      }
+      function isVis(el){
+        if(el.disabled||el.readOnly)return false;
+        var s=getComputedStyle(el);
+        return s.display!=="none"&&s.visibility!=="hidden"&&(el.offsetWidth>0||el.offsetHeight>0);
+      }
+      var inputs=[].slice.call(document.querySelectorAll('input:not([type="hidden"]):not([type="checkbox"]):not([type="radio"]):not([type="submit"]):not([type="button"]):not([type="file"]),textarea')).filter(isVis);
+      var filled=0,splitIdx=0;
+      inputs.forEach(function(el){
+        var h=getHint(el),t=(el.type||"text").toLowerCase(),ml=el.maxLength;
+        var isEmail=t==="email"||/이메일|메일|e-?mail/.test(h);
+        var isPhone=(t==="tel"||/전화|연락처|휴대폰|휴대전화|핸드폰|폰번호|번호|phone|mobile|tel/.test(h))&&!/우편번호|인증번호|주민|계좌|주문번호|비밀번호|생년/.test(h);
+        var isName=/이름|성함|성명|응모자|참여자|신청자|닉네임|name/.test(h)&&!/기업명|기관명|회사명|학교명|상품명|이벤트명|부서명|닉네임제외/.test(h);
+        var isComment=el.tagName==="TEXTAREA"&&/소감|의견|응원|한마디|건의|자유롭게|코멘트|기대평|후기|메시지/.test(h);
+        if(isEmail&&P.email){if(setVal(el,P.email))filled++;return;}
+        if(isPhone&&P.digits){
+          if(ml>0&&ml<=4&&P.digits.length>=10){
+            var seg=[p1,p2,p3][splitIdx++];
+            if(seg&&setVal(el,seg))filled++;
+            return;
+          }
+          var noHyphen=/하이픈\\s*(?:제외|없이)|-\\s*(?:제외|없이)|숫자만|기호\\s*없이/.test(h)||t==="number"||(ml===11);
+          if(setVal(el,noHyphen?P.digits:P.phone))filled++;
+          return;
+        }
+        if(isName&&P.name){if(setVal(el,P.name))filled++;return;}
+        if(isComment&&P.comment){if(setVal(el,P.comment))filled++;return;}
+      });
+      var toast=document.createElement("div");
+      toast.textContent=filled>0?"⚡ "+filled+"개 항목 자동입력 완료! (개인정보 동의 확인 후 직접 제출해 주세요)":"🔎 자동입력할 빈 이름/전화번호 칸을 찾지 못했어요. (이미 채워졌거나 커스텀 폼일 수 있습니다)";
+      toast.style.cssText="position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#14211b;color:#fff;padding:12px 18px;border-radius:999px;font:700 13px/1.4 sans-serif;z-index:2147483647;box-shadow:0 8px 24px rgba(0,0,0,0.3);max-width:92vw;text-align:center;";
+      document.body.appendChild(toast);
+      setTimeout(function(){toast.remove();},3800);
+    })();`;
+
+    const minified = fnBody.replace(/\n\s*/g, "");
+    return "javascript:" + minified.replace(/%/g, "%25").replace(/ /g, "%20");
+  }
+
+  function refreshBookmarkletPreview() {
+    const draft = {
+      name: $("profName").value.trim(),
+      phone: $("profPhone").value.trim(),
+      email: $("profEmail").value.trim(),
+      comment: $("profComment").value.trim(),
+    };
+    const code = buildBookmarkletCode(draft);
+    const link = $("bookmarkletDragLink");
+    link.setAttribute("href", code);
+    link.dataset.code = code;
+  }
+
+  function openProfileModal(focusBookmarklet = false) {
     const p = state.profile;
     $("profName").value = p.name || "";
     $("profPhone").value = p.phone || "";
     $("profEmail").value = p.email || "";
     $("profComment").value = p.comment || "";
     $("profAutoCopyPhone").checked = Boolean(p.autoCopyPhone);
+    refreshBookmarkletPreview();
     $("profileDialog").showModal();
+    if (focusBookmarklet) {
+      document.querySelector(".bookmarklet-box")?.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    }
   }
 
   function bindEvents() {
@@ -592,11 +691,35 @@
       });
     });
 
-    // Profile modal
-    $("openProfileBtn").addEventListener("click", openProfileModal);
-    $("dockConfigBtn").addEventListener("click", openProfileModal);
+    // Profile modal & bookmarklet
+    $("openProfileBtn").addEventListener("click", () => openProfileModal(false));
+    $("openBookmarkletBtn").addEventListener("click", () => openProfileModal(true));
+    $("dockConfigBtn").addEventListener("click", () => openProfileModal(false));
+    $("dockBookmarkletBtn").addEventListener("click", () => openProfileModal(true));
     $("closeProfileBtn").addEventListener("click", () => $("profileDialog").close());
     $("cancelProfileBtn").addEventListener("click", () => $("profileDialog").close());
+
+    ["profName", "profPhone", "profEmail", "profComment"].forEach((id) => {
+      $(id).addEventListener("input", refreshBookmarkletPreview);
+    });
+
+    $("bookmarkletDragLink").addEventListener("click", (e) => {
+      e.preventDefault();
+      showToast("이 버튼은 클릭하지 말고 브라우저 북마크바로 드래그해서 놓아주세요!");
+    });
+
+    $("copyBookmarkletBtn").addEventListener("click", () => {
+      refreshBookmarkletPreview();
+      const draftName = $("profName").value.trim();
+      const draftPhone = $("profPhone").value.trim();
+      if (!draftName && !draftPhone) {
+        showToast("먼저 위의 이름과 전화번호를 입력한 뒤 복사해 주세요!");
+        $("profName").focus();
+        return;
+      }
+      const code = $("bookmarkletDragLink").dataset.code || "";
+      copyText(code, "북마클릿 코드");
+    });
 
     $("profileForm").addEventListener("submit", (e) => {
       e.preventDefault();
@@ -609,14 +732,20 @@
       };
       saveJSON(STORAGE_KEYS.profile, state.profile);
       updateDockHint();
+      refreshBookmarkletPreview();
       $("profileDialog").close();
-      showToast("🔒 내 응모 정보를 브라우저 로컬에 저장했습니다.");
+      showToast("🔒 내 응모 정보를 로컬에 저장했습니다. 북마클릿도 갱신되었어요!");
     });
 
     $("clearProfileBtn").addEventListener("click", () => {
       state.profile = { name: "", phone: "", email: "", comment: "", autoCopyPhone: true };
       saveJSON(STORAGE_KEYS.profile, state.profile);
       updateDockHint();
+      $("profName").value = "";
+      $("profPhone").value = "";
+      $("profEmail").value = "";
+      $("profComment").value = "";
+      refreshBookmarkletPreview();
       $("profileDialog").close();
       showToast("저장된 응모 정보를 삭제했습니다.");
     });

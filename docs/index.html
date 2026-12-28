@@ -23,6 +23,7 @@
             <select id="editionSelect"></select>
           </label>
           <button id="themeToggle" class="icon-btn" type="button" title="다크모드 전환" aria-label="다크모드 전환">🌙</button>
+          <button id="openBookmarkletBtn" class="btn-primary" type="button">⚡ 자동입력 북마클릿</button>
           <button id="openProfileBtn" class="btn-secondary" type="button">⚙️ 내 응모 정보</button>
         </div>
       </div>
@@ -171,6 +172,7 @@
         <button class="copy-pill" data-copy="phoneDigits" type="button">번호(숫자만)</button>
         <button class="copy-pill" data-copy="email" type="button">이메일</button>
         <button class="copy-pill" data-copy="comment" type="button">소감문구</button>
+        <button id="dockBookmarkletBtn" class="copy-pill bookmarklet" type="button">⚡ 자동입력</button>
         <button id="dockConfigBtn" class="copy-pill config" type="button">⚙️ 설정</button>
       </div>
     </div>
@@ -209,6 +211,28 @@
           <span><strong>응모 버튼 클릭 시 전화번호 자동 복사</strong> (폼 열자마자 바로 붙여넣기 가능)</span>
         </label>
       </div>
+
+      <!-- Local-Only Bookmarklet Generator -->
+      <section class="bookmarklet-box" aria-label="1클릭 자동입력 북마클릿">
+        <div class="bookmarklet-head">
+          <strong>⚡ 1클릭 폼 자동입력 북마클릿 (PC · 모바일)</strong>
+          <span class="bookmarklet-safe">🔒 동의·제출 제외 / 로컬 생성</span>
+        </div>
+        <p class="bookmarklet-desc">
+          구글폼·네이버폼·설문 페이지에서 북마크를 1번만 누르면 빈 <strong>이름·전화번호·이메일·소감</strong> 칸이 자동 입력됩니다.
+          (개인정보 동의 체크와 제출은 직접 확인 후 눌러주세요)
+        </p>
+        <div class="bookmarklet-actions">
+          <a id="bookmarkletDragLink" class="bookmarklet-drag-btn" href="javascript:void(0)" draggable="true" title="이 버튼을 브라우저 북마크바로 드래그하세요">
+            ⚡ 줍줍 1초 자동입력
+          </a>
+          <button type="button" id="copyBookmarkletBtn" class="btn-secondary">📋 북마클릿 코드 복사</button>
+        </div>
+        <ol class="bookmarklet-steps">
+          <li><strong>PC:</strong> 위 초록색 <code>⚡ 줍줍 1초 자동입력</code> 버튼을 브라우저 <strong>북마크바</strong>로 끌어다 놓으세요. (<code>Ctrl+Shift+B</code>로 북마크바 표시)</li>
+          <li><strong>모바일:</strong> <code>📋 북마클릿 코드 복사</code> 클릭 → 아무 페이지나 북마크 추가 → 북마크 편집에서 URL에 붙여넣기 → 폼 페이지 주소창에 북마크 이름 검색 후 탭!</li>
+        </ol>
+      </section>
 
       <div class="modal-actions">
         <button type="button" id="clearProfileBtn" class="btn-danger-ghost">저장 정보 삭제</button>

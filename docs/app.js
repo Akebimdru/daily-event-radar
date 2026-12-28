@@ -459,7 +459,7 @@
     // Never clicks submit buttons and never checks privacy/marketing consent boxes.
     const fnBody = `(function(){
       var P=${payload};
-      if(!P.name&&!P.digits&&!P.email){alert("먼저 아침 7시 줍줍 레이더에서 내 응모 정보를 저장한 뒤 북마클릿을 다시 만들어 주세요.");return;}
+      if(!P.name&&!P.digits&&!P.email){alert("먼저 아침 7시 쌀먹레이더에서 내 응모 정보를 저장한 뒤 북마클릿을 다시 만들어 주세요.");return;}
       var p1=P.digits.slice(0,3),p2=P.digits.length===11?P.digits.slice(3,7):P.digits.slice(3,6),p3=P.digits.length===11?P.digits.slice(7,11):P.digits.slice(6,10);
       function setVal(el,val){
         if(!val||el.value&&el.value.trim().length>0)return false;

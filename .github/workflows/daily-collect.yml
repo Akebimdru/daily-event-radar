@@ -2,8 +2,9 @@ name: Daily 7AM Event Collector
 
 on:
   schedule:
-    # 07:00 KST every day (22:00 UTC previous day)
-    - cron: "0 22 * * *"
+    # Off-peak minutes to avoid GitHub Actions :00 top-of-hour queue delays (07:11 & 07:43 KST)
+    - cron: "11 22 * * *"
+    - cron: "43 22 * * *"
   workflow_dispatch:
 
 permissions:
@@ -16,15 +17,30 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
+      - name: Skip duplicate scheduled run if today's edition already exists
+        id: check
+        if: github.event_name == 'schedule'
+        run: |
+          TODAY_DATE=$(TZ=Asia/Seoul date +"%Y-%m-%d")
+          if [ -f "docs/data/archive/${TODAY_DATE}.json" ]; then
+            echo "Today's edition (${TODAY_DATE}) already published. Skipping duplicate scheduled run."
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+          fi
+
       - name: Set up Python 3.12
+        if: steps.check.outputs.skip != 'true'
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
 
       - name: Collect simple-participation events (07:00~06:59 KST window)
+        if: steps.check.outputs.skip != 'true'
         run: python3 scripts/collect_events.py --output-dir docs/data --max-posts 200
 
       - name: Commit and push updated event feed
+        if: steps.check.outputs.skip != 'true'
         run: |
           git config user.name "daily-event-radar-bot"
           git config user.email "actions@users.noreply.github.com"

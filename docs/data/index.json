@@ -1,7 +1,15 @@
 {
-  "updated_at": "2027-01-01T11:42:07.724911+09:00",
-  "latest_date": "2027-01-01",
+  "updated_at": "2027-01-02T11:40:19.171765+09:00",
+  "latest_date": "2027-01-02",
   "editions": [
+    {
+      "date": "2027-01-02",
+      "window_display": "2027.01.01 07:00 ~ 2027.01.02 06:59 KST",
+      "total": 90,
+      "ultra_simple": 37,
+      "after_cutoff_total": 70,
+      "file": "data/archive/2027-01-02.json"
+    },
     {
       "date": "2027-01-01",
       "window_display": "2026.12.31 07:00 ~ 2027.01.01 06:59 KST",

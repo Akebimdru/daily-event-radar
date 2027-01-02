@@ -1,33 +1,33 @@
 {
   "edition_date": "2027-01-02",
-  "generated_at": "2027-01-02T11:40:19.171765+09:00",
-  "generated_display": "2027-01-02 11:40 KST",
+  "generated_at": "2027-01-02T12:55:00.024364+09:00",
+  "generated_display": "2027-01-02 12:55 KST",
   "window": {
     "start": "2027-01-01T07:00:00+09:00",
     "end": "2027-01-02T06:59:59+09:00",
     "display": "2027.01.01 07:00 ~ 2027.01.02 06:59 KST"
   },
   "stats": {
-    "total": 90,
-    "guaranteed": 21,
-    "first_come": 6,
-    "ultra_simple": 37,
-    "with_direct_form": 33,
-    "food_gifticon": 87,
-    "cash_voucher": 76,
-    "public_survey": 69,
-    "closing_soon": 40
+    "total": 78,
+    "guaranteed": 23,
+    "first_come": 8,
+    "ultra_simple": 25,
+    "with_direct_form": 25,
+    "food_gifticon": 72,
+    "cash_voucher": 69,
+    "public_survey": 57,
+    "closing_soon": 33
   },
   "after_cutoff_stats": {
-    "total": 70,
+    "total": 46,
     "guaranteed": 8,
-    "first_come": 15,
-    "ultra_simple": 37,
-    "with_direct_form": 39,
-    "food_gifticon": 63,
-    "cash_voucher": 64,
-    "public_survey": 55,
-    "closing_soon": 32
+    "first_come": 5,
+    "ultra_simple": 27,
+    "with_direct_form": 26,
+    "food_gifticon": 44,
+    "cash_voucher": 42,
+    "public_survey": 34,
+    "closing_soon": 18
   },
   "events": [
     {
@@ -193,6 +193,134 @@
       "direct_link_count": 0
     },
     {
+      "id": "eecae7c6d89c",
+      "title": "티패널 회원가입하고 프로파일 조사 응답하면 메가커피 아메리카노 (~1.31)",
+      "summary": "추천인입력 이벤트는 끝났네요 가입하시고 일주일 내에 발송되는 프로파일 조사 참여시 메가커피 받아요",
+      "published_at": "2027-01-01T14:48:34.194000+09:00",
+      "published_display": "01/01 14:48",
+      "source_type": "naver_blog",
+      "source_name": "네이버 블로그 · 엘린조이",
+      "source_url": "https://blog.naver.com/ellinjoy/224539358441",
+      "primary_url": "https://naver.me/xTyNwy5m",
+      "direct_form_urls": [
+        "https://naver.me/xTyNwy5m"
+      ],
+      "official_urls": [],
+      "has_direct_form": true,
+      "is_roundup": false,
+      "prizes": [
+        "커피 기프티콘",
+        "현금/포인트",
+        "모바일 기프티콘"
+      ],
+      "winner_count": "전원 증정",
+      "reward_type": "guaranteed",
+      "reward_rank": 3,
+      "reward_label": "💯 확정 지급 (전원/100%)",
+      "deadline": "~1/31 (D-29)",
+      "days_left": 29,
+      "categories": [
+        "food_gifticon",
+        "cash_voucher",
+        "public_survey"
+      ],
+      "primary_category": "food_gifticon",
+      "required_info": [
+        "네이버폼",
+        "설문응답",
+        "퀴즈참여"
+      ],
+      "warnings": [
+        "앱/가입 확인필요"
+      ],
+      "simplicity_score": 69,
+      "simplicity_tier": "simple",
+      "simplicity_label": "👍 간단 참여 (설문·퀴즈)",
+      "quiz_hint": "",
+      "is_public_org": false,
+      "direct_link_count": 1
+    },
+    {
+      "id": "13ac50270356",
+      "title": "2027 백화점 3사 신년 정기세일 기간 비교 신세계 롯데 현대 최대 70% 할인 상품권 총정리",
+      "summary": "2027년 새해 첫 백화점 정기세일이 1월 2일(토)부터 1월 17일(일)까지 16일간 동시에 시작됩니다. 신세계·롯데·현대백화점 3사 모두 기간은 같지만, 브랜드 수와 최대 할인율, 상품권·카드 사은 구조가 꽤 다릅니다. 이번 주말 백화점 방문 전에 어디를 가는 게 유리한지, 3사 혜택을...",
+      "published_at": "2027-01-01T23:46:16.854000+09:00",
+      "published_display": "01/01 23:46",
+      "source_type": "naver_blog",
+      "source_name": "네이버 블로그 · 패션클립",
+      "source_url": "https://blog.naver.com/enterclip/224539877181",
+      "primary_url": "https://blog.naver.com/enterclip/224539877181",
+      "direct_form_urls": [],
+      "official_urls": [],
+      "has_direct_form": false,
+      "is_roundup": false,
+      "prizes": [
+        "백화점/마트 상품권 (60만원)"
+      ],
+      "winner_count": "",
+      "reward_type": "guaranteed",
+      "reward_rank": 3,
+      "reward_label": "💯 확정 지급 (전원/100%)",
+      "deadline": "~1/3 (D-1)",
+      "days_left": 1,
+      "categories": [
+        "food_gifticon",
+        "cash_voucher",
+        "public_survey"
+      ],
+      "primary_category": "cash_voucher",
+      "required_info": [
+        "단순 참여"
+      ],
+      "warnings": [],
+      "simplicity_score": 55,
+      "simplicity_tier": "simple",
+      "simplicity_label": "👍 간단 참여 (설문·퀴즈)",
+      "quiz_hint": "",
+      "is_public_org": true,
+      "direct_link_count": 0
+    },
+    {
+      "id": "333edf897c3e",
+      "title": "H몰 밸런스게임 이벤트",
+      "summary": "이벤트 변경ㆍ종료 될 수 있는 점 참고 문의는 해당 고객센터로 해주세요！",
+      "published_at": "2027-01-01T12:48:19.140000+09:00",
+      "published_display": "01/01 12:48",
+      "source_type": "naver_blog",
+      "source_name": "네이버 블로그 · 올소",
+      "source_url": "https://blog.naver.com/enjoy--/224539239588",
+      "primary_url": "https://blog.naver.com/enjoy--/224539239588",
+      "direct_form_urls": [],
+      "official_urls": [],
+      "has_direct_form": false,
+      "is_roundup": false,
+      "prizes": [
+        "커피 기프티콘 (1천원)",
+        "모바일 기프티콘"
+      ],
+      "winner_count": "전원 증정",
+      "reward_type": "guaranteed",
+      "reward_rank": 3,
+      "reward_label": "💯 확정 지급 (전원/100%)",
+      "deadline": "본문 확인",
+      "days_left": 30,
+      "categories": [
+        "food_gifticon",
+        "public_survey"
+      ],
+      "primary_category": "food_gifticon",
+      "required_info": [
+        "단순 참여"
+      ],
+      "warnings": [],
+      "simplicity_score": 55,
+      "simplicity_tier": "simple",
+      "simplicity_label": "👍 간단 참여 (설문·퀴즈)",
+      "quiz_hint": "",
+      "is_public_org": true,
+      "direct_link_count": 0
+    },
+    {
       "id": "725679b12a39",
       "title": "홈앤쇼핑 메가커피 100원 전원 증정! 출석체크 5,000원 받고 반값 쇼핑까지",
       "summary": "2027년 새해부터 챙겨야 할 앱테크 소식입니다! 홈앤쇼핑에서 1월 신년맞이 100원 래플과 출석체크 이벤트를 진행하고 있어요.",
@@ -321,53 +449,6 @@
       "direct_link_count": 0
     },
     {
-      "id": "9cd2d0d0936f",
-      "title": "♥*1월 2일*현재 진행중인 이벤트 모음♥",
-      "summary": "*이벤트 공유 목적의 글이라, 이벤트 페이지에서 반드시 날짜,내용등을 확인하시고 참여하세요.",
-      "published_at": "2027-01-02T00:00:09.984000+09:00",
-      "published_display": "01/02 00:00",
-      "source_type": "naver_blog",
-      "source_name": "네이버 블로그 · 모아모아",
-      "source_url": "https://blog.naver.com/mini1023456/224539892730",
-      "primary_url": "https://blog.naver.com/mini1023456/224539892730",
-      "direct_form_urls": [],
-      "official_urls": [],
-      "has_direct_form": false,
-      "is_roundup": false,
-      "prizes": [
-        "커피 기프티콘 (1천원)",
-        "네이버페이",
-        "현금/포인트"
-      ],
-      "winner_count": "전원 증정",
-      "reward_type": "guaranteed",
-      "reward_rank": 3,
-      "reward_label": "💯 확정 지급 (전원/100%)",
-      "deadline": "~1/3 (D-1)",
-      "days_left": 1,
-      "categories": [
-        "food_gifticon",
-        "cash_voucher",
-        "public_survey"
-      ],
-      "primary_category": "food_gifticon",
-      "required_info": [
-        "이름·전화번호",
-        "설문응답",
-        "퀴즈참여"
-      ],
-      "warnings": [
-        "앱/가입 확인필요",
-        "SNS 확인"
-      ],
-      "simplicity_score": 49,
-      "simplicity_tier": "check_needed",
-      "simplicity_label": "🔎 참여조건 확인",
-      "quiz_hint": "",
-      "is_public_org": true,
-      "direct_link_count": 0
-    },
-    {
       "id": "ffb765ba12ca",
       "title": "이니스프리 카톡플친 무배쿠폰~04.30",
       "summary": "이벤트 기간 : 2027.01.01~2027.04.30 이니스프리 무배쿠폰 전원",
@@ -392,89 +473,6 @@
       "reward_label": "💯 확정 지급 (전원/100%)",
       "deadline": "선착순 (조기마감 주의)",
       "days_left": 2,
-      "categories": [
-        "food_gifticon",
-        "cash_voucher"
-      ],
-      "primary_category": "food_gifticon",
-      "required_info": [
-        "단순 참여"
-      ],
-      "warnings": [],
-      "simplicity_score": 45,
-      "simplicity_tier": "check_needed",
-      "simplicity_label": "🔎 참여조건 확인",
-      "quiz_hint": "",
-      "is_public_org": false,
-      "direct_link_count": 0
-    },
-    {
-      "id": "ae79978ff57d",
-      "title": "넾마트 캘로그 프링글스 오리지널 110g 2개 1,900원(무배)",
-      "summary": "이벤트 기간 : 소진시까지 프링글스 오리지널 110g 2개 1,900원(무배)",
-      "published_at": "2027-01-02T00:22:21.678000+09:00",
-      "published_display": "01/02 00:22",
-      "source_type": "naver_blog",
-      "source_name": "네이버 블로그 · 마켓존",
-      "source_url": "https://blog.naver.com/marketzone/224539913445",
-      "primary_url": "https://blog.naver.com/marketzone/224539913445",
-      "direct_form_urls": [],
-      "official_urls": [],
-      "has_direct_form": false,
-      "is_roundup": false,
-      "prizes": [
-        "커피 기프티콘 (1,900원)",
-        "네이버페이",
-        "모바일 기프티콘"
-      ],
-      "winner_count": "전원 증정",
-      "reward_type": "guaranteed",
-      "reward_rank": 3,
-      "reward_label": "💯 확정 지급 (전원/100%)",
-      "deadline": "선착순 (조기마감 주의)",
-      "days_left": 2,
-      "categories": [
-        "food_gifticon",
-        "cash_voucher"
-      ],
-      "primary_category": "food_gifticon",
-      "required_info": [
-        "단순 참여"
-      ],
-      "warnings": [],
-      "simplicity_score": 45,
-      "simplicity_tier": "check_needed",
-      "simplicity_label": "🔎 참여조건 확인",
-      "quiz_hint": "",
-      "is_public_org": false,
-      "direct_link_count": 0
-    },
-    {
-      "id": "7a08db52453a",
-      "title": "요기요 포인트 뽑기(랜덤 ~1만p)즉당~01.02",
-      "summary": "이벤트 기간 : 2027.01.02 랜덤 포인트 100~10,000p",
-      "published_at": "2027-01-02T00:18:25.554000+09:00",
-      "published_display": "01/02 00:18",
-      "source_type": "naver_blog",
-      "source_name": "네이버 블로그 · 마켓존",
-      "source_url": "https://blog.naver.com/marketzone/224539909958",
-      "primary_url": "https://blog.naver.com/marketzone/224539909958",
-      "direct_form_urls": [],
-      "official_urls": [],
-      "has_direct_form": false,
-      "is_roundup": false,
-      "prizes": [
-        "커피 기프티콘",
-        "배달 상품권",
-        "네이버페이",
-        "현금/포인트"
-      ],
-      "winner_count": "전원 증정",
-      "reward_type": "guaranteed",
-      "reward_rank": 3,
-      "reward_label": "💯 확정 지급 (전원/100%)",
-      "deadline": "~1/2 (오늘 마감)",
-      "days_left": 0,
       "categories": [
         "food_gifticon",
         "cash_voucher"
@@ -526,6 +524,50 @@
         "단순 참여"
       ],
       "warnings": [],
+      "simplicity_score": 45,
+      "simplicity_tier": "check_needed",
+      "simplicity_label": "🔎 참여조건 확인",
+      "quiz_hint": "",
+      "is_public_org": false,
+      "direct_link_count": 0
+    },
+    {
+      "id": "8150b55abcd2",
+      "title": "[현대홈쇼핑]2027 양의 해 맞이 밸런스 게임(메가커피*매일 200명)",
+      "summary": "*이벤트 공유 목적의 글이라, 해당 페이지에서 반드시 정보 확인 하셔야 합니다.",
+      "published_at": "2027-01-01T21:36:47.017000+09:00",
+      "published_display": "01/01 21:36",
+      "source_type": "naver_blog",
+      "source_name": "네이버 블로그 · 모아모아",
+      "source_url": "https://blog.naver.com/mini1023456/224539745000",
+      "primary_url": "https://blog.naver.com/mini1023456/224539745000",
+      "direct_form_urls": [],
+      "official_urls": [],
+      "has_direct_form": false,
+      "is_roundup": false,
+      "prizes": [
+        "스타벅스 (1,000원)",
+        "커피 기프티콘",
+        "네이버페이",
+        "모바일 기프티콘"
+      ],
+      "winner_count": "전원 증정",
+      "reward_type": "guaranteed",
+      "reward_rank": 3,
+      "reward_label": "💯 확정 지급 (전원/100%)",
+      "deadline": "본문 확인",
+      "days_left": 30,
+      "categories": [
+        "food_gifticon",
+        "cash_voucher"
+      ],
+      "primary_category": "food_gifticon",
+      "required_info": [
+        "퀴즈참여"
+      ],
+      "warnings": [
+        "SNS 확인"
+      ],
       "simplicity_score": 45,
       "simplicity_tier": "check_needed",
       "simplicity_label": "🔎 참여조건 확인",
@@ -956,115 +998,31 @@
       "direct_link_count": 0
     },
     {
-      "id": "739d9d20a87c",
-      "title": "[톡딜] 신라면10+안성탕면5+너구리5+짜파게티5개 17,570원 무배",
-      "summary": "https://clink.kakao.com/sp/3RTx7Hx5iNlCssP3?ref=SHARE_AF #원딜 #꽁쇼 #100원딜 #배송비체험딜 #참여 #즉시지급 #즉당 #줍줍 #스벅커피 #스타벅스 #식비방어 #앱테크 #짠테크 #리워드 #캐시백 #공짜 #무료배송 #설문조사 #이벤트응모 #기프...",
-      "published_at": "2027-01-01T23:10:53.303000+09:00",
-      "published_display": "01/01 23:10",
+      "id": "79fe4cc217e3",
+      "title": "이니스프리 출석체크하고 뷰티포인트 3000P 받아요",
+      "summary": "만근하면 최대 3천 뷰티포인트 https://m.innisfree.com/kr/ko/ca/event/107199",
+      "published_at": "2027-01-01T16:25:50.099000+09:00",
+      "published_display": "01/01 16:25",
       "source_type": "naver_blog",
-      "source_name": "네이버 블로그 · 핫딜퀸",
-      "source_url": "https://blog.naver.com/kk3337777/224539841352",
-      "primary_url": "https://blog.naver.com/kk3337777/224539841352",
-      "direct_form_urls": [],
-      "official_urls": [],
-      "has_direct_form": false,
-      "is_roundup": false,
-      "prizes": [
-        "스타벅스 (17,570원)",
-        "모바일 기프티콘"
-      ],
-      "winner_count": "",
-      "reward_type": "first_come",
-      "reward_rank": 2,
-      "reward_label": "🏃 선착순 지급",
-      "deadline": "선착순 (조기마감 주의)",
-      "days_left": 2,
-      "categories": [
-        "food_gifticon",
-        "public_survey"
-      ],
-      "primary_category": "food_gifticon",
-      "required_info": [
-        "설문응답"
-      ],
-      "warnings": [],
-      "simplicity_score": 63,
-      "simplicity_tier": "simple",
-      "simplicity_label": "👍 간단 참여 (설문·퀴즈)",
-      "quiz_hint": "",
-      "is_public_org": true,
-      "direct_link_count": 0
-    },
-    {
-      "id": "eafa6bc8f43a",
-      "title": "[지마켓] 생표고버섯 실속 2kg 표고 파지 가정용 8,620원 무배",
-      "summary": "생표고버섯 실속 2kg 표고 파지 가정용 https://link.gmarket.co.kr/JvHUhreow",
-      "published_at": "2027-01-01T22:45:05.744000+09:00",
-      "published_display": "01/01 22:45",
-      "source_type": "naver_blog",
-      "source_name": "네이버 블로그 · 핫딜퀸",
-      "source_url": "https://blog.naver.com/kk3337777/224539815579",
-      "primary_url": "https://blog.naver.com/kk3337777/224539815579",
-      "direct_form_urls": [],
-      "official_urls": [],
-      "has_direct_form": false,
-      "is_roundup": false,
-      "prizes": [
-        "스타벅스 (8,620원)",
-        "모바일 기프티콘"
-      ],
-      "winner_count": "",
-      "reward_type": "first_come",
-      "reward_rank": 2,
-      "reward_label": "🏃 선착순 지급",
-      "deadline": "선착순 (조기마감 주의)",
-      "days_left": 2,
-      "categories": [
-        "food_gifticon",
-        "public_survey"
-      ],
-      "primary_category": "food_gifticon",
-      "required_info": [
-        "설문응답"
-      ],
-      "warnings": [],
-      "simplicity_score": 63,
-      "simplicity_tier": "simple",
-      "simplicity_label": "👍 간단 참여 (설문·퀴즈)",
-      "quiz_hint": "",
-      "is_public_org": true,
-      "direct_link_count": 0
-    },
-    {
-      "id": "16678e8c2020",
-      "title": "2027 새해 연휴 외식·편의점 할인 총정리 | 도미노 포장 40%·버거킹 2개 6,000원",
-      "summary": "2027-01-01(금) 기준, 새해 첫 연휴(2027-01-01~01-03)에 바로 쓸 수 있는 외식·배달·카페·편의점 할인만 모았습니다. 2027-01-03(일) 전에 챙길 건 KFC 통다리 1+1과 쿠팡이츠 최대 1만 원, 2027-01-05(화) 전에는 버거킹 버거 2개 6,000원...",
-      "published_at": "2027-01-01T18:16:30.561000+09:00",
-      "published_display": "01/01 18:16",
-      "source_type": "naver_blog",
-      "source_name": "네이버 블로그 · 정티끌",
-      "source_url": "https://blog.naver.com/tikkeul_zip/224539556562",
-      "primary_url": "https://blog.naver.com/tikkeul_zip/224539556562",
+      "source_name": "네이버 블로그 · 엘린조이",
+      "source_url": "https://blog.naver.com/ellinjoy/224539453288",
+      "primary_url": "https://blog.naver.com/ellinjoy/224539453288",
       "direct_form_urls": [],
       "official_urls": [
-        "https://web.dominos.co.kr/event/viewHtml?seq=2501&gubun=E0200",
-        "https://web.dominos.co.kr/event/viewHtml?seq=2501&#38;gubun=E0200",
-        "https://www.burgerking.co.kr/event/detail/1854",
-        "https://www.gong-cha.co.kr/brand/content/eventlist",
-        "https://pji.co.kr/event/ongoing/9655"
+        "https://m.innisfree.com/kr/ko/ca/event/107199"
       ],
       "has_direct_form": false,
       "is_roundup": false,
       "prizes": [
-        "편의점 상품권 (6,000원)",
-        "치킨/피자/버거"
+        "현금/포인트",
+        "모바일 기프티콘"
       ],
-      "winner_count": "",
-      "reward_type": "first_come",
-      "reward_rank": 2,
-      "reward_label": "🏃 선착순 지급",
-      "deadline": "~1/3 (D-1)",
-      "days_left": 1,
+      "winner_count": "전원 증정",
+      "reward_type": "guaranteed",
+      "reward_rank": 3,
+      "reward_label": "💯 확정 지급 (전원/100%)",
+      "deadline": "선착순 (조기마감 주의)",
+      "days_left": 2,
       "categories": [
         "food_gifticon",
         "cash_voucher",
@@ -1072,15 +1030,96 @@
       ],
       "primary_category": "food_gifticon",
       "required_info": [
-        "설문응답"
+        "설문응답",
+        "퀴즈참여"
+      ],
+      "warnings": [
+        "앱/가입 확인필요"
+      ],
+      "simplicity_score": 39,
+      "simplicity_tier": "check_needed",
+      "simplicity_label": "🔎 참여조건 확인",
+      "quiz_hint": "",
+      "is_public_org": false,
+      "direct_link_count": 1
+    },
+    {
+      "id": "c44cddbde840",
+      "title": "키자니아 부산 할인꿀팁 최대 50%, 오후권 종일권 가격 및 추천 나이",
+      "summary": "겨울방학이 시작되니 아이와 어디를 가야 할지 고민되는데요. 추운 날씨에 실내에서 놀면서 다양한 직업체험까지 할 수 있는 키자니아 부산도 괜찮겠더라고요.",
+      "published_at": "2027-01-01T23:56:21.135000+09:00",
+      "published_display": "01/01 23:56",
+      "source_type": "naver_blog",
+      "source_name": "네이버 블로그 · 해봄",
+      "source_url": "https://blog.naver.com/wjby1108/224539887603",
+      "primary_url": "https://blog.naver.com/wjby1108/224539887603",
+      "direct_form_urls": [],
+      "official_urls": [],
+      "has_direct_form": false,
+      "is_roundup": false,
+      "prizes": [
+        "경품 20,000원"
+      ],
+      "winner_count": "1명",
+      "reward_type": "first_come",
+      "reward_rank": 2,
+      "reward_label": "🏃 선착순 지급",
+      "deadline": "~2/28 (D-57)",
+      "days_left": 57,
+      "categories": [
+        "cash_voucher",
+        "public_survey"
+      ],
+      "primary_category": "cash_voucher",
+      "required_info": [
+        "단순 참여"
       ],
       "warnings": [],
-      "simplicity_score": 63,
+      "simplicity_score": 55,
       "simplicity_tier": "simple",
       "simplicity_label": "👍 간단 참여 (설문·퀴즈)",
       "quiz_hint": "",
       "is_public_org": true,
-      "direct_link_count": 5
+      "direct_link_count": 0
+    },
+    {
+      "id": "6af4c82b5475",
+      "title": "2027 대구 군위 삼국유사테마파크 윈터페스타 눈썰매장 1월개장, 대구근교 아이랑 가볼만한곳",
+      "summary": "출처 : 군위 삼국유사테마파크 누리집 대구 겨울방학 아이와 가볼 만한 곳을 찾고 계시나요?",
+      "published_at": "2027-01-01T23:34:51.358000+09:00",
+      "published_display": "01/01 23:34",
+      "source_type": "naver_blog",
+      "source_name": "네이버 블로그 · 루울루",
+      "source_url": "https://blog.naver.com/thsj74/224539865708",
+      "primary_url": "https://blog.naver.com/thsj74/224539865708",
+      "direct_form_urls": [],
+      "official_urls": [],
+      "has_direct_form": false,
+      "is_roundup": false,
+      "prizes": [
+        "백화점/마트 상품권"
+      ],
+      "winner_count": "선착순 200명",
+      "reward_type": "first_come",
+      "reward_rank": 2,
+      "reward_label": "🏃 선착순 지급",
+      "deadline": "~1/10 (D-8)",
+      "days_left": 8,
+      "categories": [
+        "cash_voucher",
+        "public_survey"
+      ],
+      "primary_category": "cash_voucher",
+      "required_info": [
+        "단순 참여"
+      ],
+      "warnings": [],
+      "simplicity_score": 55,
+      "simplicity_tier": "simple",
+      "simplicity_label": "👍 간단 참여 (설문·퀴즈)",
+      "quiz_hint": "",
+      "is_public_org": true,
+      "direct_link_count": 0
     },
     {
       "id": "6ca1b3d88e21",
@@ -1128,6 +1167,85 @@
       "quiz_hint": "",
       "is_public_org": true,
       "direct_link_count": 4
+    },
+    {
+      "id": "c6960d6e6d3d",
+      "title": "2026 키즈마일 스마일 마켓｜부산 롯데백화점 팝업 오픈런 럭키박스 후기 (위치, 김원효 네고, 이유식준비물)",
+      "summary": "오늘은 부산 롯데백화점 팝업 키즈마일 스마일 마켓에 다녀왔어요.",
+      "published_at": "2027-01-01T23:14:44.156000+09:00",
+      "published_display": "01/01 23:14",
+      "source_type": "naver_blog",
+      "source_name": "네이버 블로그 · 츄맘",
+      "source_url": "https://blog.naver.com/charmcharm365/224539845423",
+      "primary_url": "https://blog.naver.com/charmcharm365/224539845423",
+      "direct_form_urls": [],
+      "official_urls": [],
+      "has_direct_form": false,
+      "is_roundup": false,
+      "prizes": [
+        "백화점/마트 상품권 (15만원)"
+      ],
+      "winner_count": "",
+      "reward_type": "first_come",
+      "reward_rank": 2,
+      "reward_label": "🏃 선착순 지급",
+      "deadline": "~1/10 (D-8)",
+      "days_left": 8,
+      "categories": [
+        "cash_voucher"
+      ],
+      "primary_category": "cash_voucher",
+      "required_info": [
+        "단순 참여"
+      ],
+      "warnings": [],
+      "simplicity_score": 45,
+      "simplicity_tier": "check_needed",
+      "simplicity_label": "🔎 참여조건 확인",
+      "quiz_hint": "",
+      "is_public_org": false,
+      "direct_link_count": 0
+    },
+    {
+      "id": "af3ca2046d62",
+      "title": "[이벤트리마인드]신한은행 SOL LINK계좌 보유자 대상 미션 완료하고 럭키볼받아서 기프티콘 교환 가능(1월 31일까지)이번달 마지막 럭키볼받아서 교환하기",
+      "summary": "[이벤트]신한은행 SOL LINK계좌 보유자 대상 미션 완료하고 럭키볼받아서 기프티콘 교환 가능 (9월 10일~12월 31일) https://m.blog.naver.com/kyuing2020/224452245631",
+      "published_at": "2027-01-01T23:14:29.452000+09:00",
+      "published_display": "01/01 23:14",
+      "source_type": "naver_blog",
+      "source_name": "네이버 블로그 · 규잉",
+      "source_url": "https://blog.naver.com/kyuing2020/224539845168",
+      "primary_url": "https://blog.naver.com/kyuing2020/224539845168",
+      "direct_form_urls": [],
+      "official_urls": [],
+      "has_direct_form": false,
+      "is_roundup": false,
+      "prizes": [
+        "커피 기프티콘 (30만원)",
+        "현금/포인트",
+        "모바일 기프티콘"
+      ],
+      "winner_count": "",
+      "reward_type": "first_come",
+      "reward_rank": 2,
+      "reward_label": "🏃 선착순 지급",
+      "deadline": "~1/31 (D-29)",
+      "days_left": 29,
+      "categories": [
+        "food_gifticon",
+        "cash_voucher"
+      ],
+      "primary_category": "food_gifticon",
+      "required_info": [
+        "단순 참여"
+      ],
+      "warnings": [],
+      "simplicity_score": 45,
+      "simplicity_tier": "check_needed",
+      "simplicity_label": "🔎 참여조건 확인",
+      "quiz_hint": "",
+      "is_public_org": false,
+      "direct_link_count": 0
     },
     {
       "id": "71ef546eaabf",
@@ -1214,6 +1332,52 @@
       "direct_link_count": 0
     },
     {
+      "id": "e3e1d2e76cc1",
+      "title": "요기요 bhc, 호식이두마리치킨, 꾸브라꼬숯불치킨, 도미노피자 선착순 최대 9천원 할인 쿠폰 (오후 3시 오픈) + 요기요 포인트 400원",
+      "summary": "bhc, 호식이두마리치킨, 꾸브라꼬숯불치킨, 도미노피자 요기요 400포인트도 받아가세요",
+      "published_at": "2027-01-01T14:50:00+09:00",
+      "published_display": "01/01 14:50",
+      "source_type": "naver_blog",
+      "source_name": "네이버 블로그 · 엘린조이",
+      "source_url": "https://blog.naver.com/ellinjoy/224538475996",
+      "primary_url": "https://blog.naver.com/ellinjoy/224538475996",
+      "direct_form_urls": [],
+      "official_urls": [],
+      "has_direct_form": false,
+      "is_roundup": false,
+      "prizes": [
+        "배달 상품권 (9천원)",
+        "치킨/피자/버거",
+        "현금/포인트",
+        "모바일 기프티콘"
+      ],
+      "winner_count": "전원 증정",
+      "reward_type": "first_come",
+      "reward_rank": 2,
+      "reward_label": "🏃 선착순 지급",
+      "deadline": "선착순 (조기마감 주의)",
+      "days_left": 2,
+      "categories": [
+        "food_gifticon",
+        "cash_voucher",
+        "public_survey"
+      ],
+      "primary_category": "food_gifticon",
+      "required_info": [
+        "설문응답",
+        "퀴즈참여"
+      ],
+      "warnings": [
+        "앱/가입 확인필요"
+      ],
+      "simplicity_score": 39,
+      "simplicity_tier": "check_needed",
+      "simplicity_label": "🔎 참여조건 확인",
+      "quiz_hint": "",
+      "is_public_org": false,
+      "direct_link_count": 0
+    },
+    {
       "id": "281c3fa25e60",
       "title": "2027년 1월 무료 경품 이벤트·퀴즈 정답 총정리 2탄 | 응모 링크 10곳 마감순",
       "summary": "안녕하세요, 몽몽이입니다! 어제 올려 드린 2027년 1월 무료 경품 이벤트 1탄에 이어서, 오늘은 한 곳도 겹치지 않는 새로운 무료 퀴즈·설문 이벤트 10곳을 마감일 순으로 정리해 왔어요.",
@@ -1265,97 +1429,6 @@
       "quiz_hint": "2027년 1월 무료 경품 이벤트·퀴즈 정답 총정리 2탄 | 응모 링크 10곳 마감순",
       "is_public_org": true,
       "direct_link_count": 4
-    },
-    {
-      "id": "447217d7729b",
-      "title": "🥉 [01/22 마감] 독립기념관 겨울호 타임라인 퀴즈 정답! 커피 기프티콘 10명 무료 이벤트",
-      "summary": "새해를 하루 앞둔 오늘, 잠깐 커피 한 잔 마실 여유 챙기면서 10초 만에 응모할 수 있는 가벼운 퀴즈 하나 가져왔어요! 😊 로그인도, 번거로운 회원가입도 없이 딱 1문제만 맞히고 연락처 남기면 끝나는 깔끔한 이벤트예요.",
-      "published_at": "2027-01-01T22:59:23.697000+09:00",
-      "published_display": "01/01 22:59",
-      "source_type": "naver_blog",
-      "source_name": "네이버 블로그 · 용파파",
-      "source_url": "https://blog.naver.com/98violet_yj/224539829802",
-      "primary_url": "https://form.naver.com/response/JF5JNqldAvq",
-      "direct_form_urls": [
-        "https://form.naver.com/response/JF5JNqldAvq"
-      ],
-      "official_urls": [
-        "https://www.i815.or.kr"
-      ],
-      "has_direct_form": true,
-      "is_roundup": false,
-      "prizes": [
-        "커피 기프티콘",
-        "모바일 기프티콘"
-      ],
-      "winner_count": "10명",
-      "reward_type": "lottery",
-      "reward_rank": 1,
-      "reward_label": "🎲 추첨 지급",
-      "deadline": "~1/22 (D-20)",
-      "days_left": 20,
-      "categories": [
-        "food_gifticon",
-        "public_survey"
-      ],
-      "primary_category": "food_gifticon",
-      "required_info": [
-        "네이버폼",
-        "이름·전화번호",
-        "퀴즈참여"
-      ],
-      "warnings": [],
-      "simplicity_score": 100,
-      "simplicity_tier": "ultra_simple",
-      "simplicity_label": "⚡ 초간단 (이름·번호/무로그인)",
-      "quiz_hint": "🥉 [01/22 마감] 독립기념관 겨울호 타임라인 퀴즈 정답! 커피 기프티콘 10명 무료 이벤트",
-      "is_public_org": true,
-      "direct_link_count": 2
-    },
-    {
-      "id": "317ca2756243",
-      "title": "🥈 [01/05 마감] 스페이스애드 직장인의 OTT·영화관 트렌드 서베이",
-      "summary": "출근길이나 점심시간, 아이 낮잠 시간에 잠깐 3분만 내주세요. 따뜻한 아메리카노 한 잔, 소소한 행운으로 돌아올 수 있는 무로그인 설문 이벤트 가져왔어요!",
-      "published_at": "2027-01-01T22:36:09.834000+09:00",
-      "published_display": "01/01 22:36",
-      "source_type": "naver_blog",
-      "source_name": "네이버 블로그 · 용파파",
-      "source_url": "https://blog.naver.com/98violet_yj/224539806441",
-      "primary_url": "https://smore.im/form/t9C1jqycK8",
-      "direct_form_urls": [
-        "https://smore.im/form/t9C1jqycK8"
-      ],
-      "official_urls": [],
-      "has_direct_form": true,
-      "is_roundup": false,
-      "prizes": [
-        "커피 기프티콘",
-        "모바일 기프티콘"
-      ],
-      "winner_count": "100명",
-      "reward_type": "lottery",
-      "reward_rank": 1,
-      "reward_label": "🎲 추첨 지급",
-      "deadline": "~1/5 (D-3)",
-      "days_left": 3,
-      "categories": [
-        "food_gifticon",
-        "public_survey"
-      ],
-      "primary_category": "food_gifticon",
-      "required_info": [
-        "무로그인",
-        "간편 설문폼",
-        "이름·전화번호",
-        "설문응답"
-      ],
-      "warnings": [],
-      "simplicity_score": 100,
-      "simplicity_tier": "ultra_simple",
-      "simplicity_label": "⚡ 초간단 (이름·번호/무로그인)",
-      "quiz_hint": "",
-      "is_public_org": false,
-      "direct_link_count": 1
     },
     {
       "id": "c5f8321889a2",
@@ -2067,57 +2140,6 @@
       "direct_link_count": 12
     },
     {
-      "id": "1ffd6167d6ca",
-      "title": "무인증경품 무료경품 6선 | 기프티콘·상품권 쌀먹",
-      "summary": "무료경품 6건을 모았어요. 마감 임박순으로 정리했으니",
-      "published_at": "2027-01-01T13:38:34.799000+09:00",
-      "published_display": "01/01 13:38",
-      "source_type": "naver_blog",
-      "source_name": "네이버 블로그 · 내가팼쓰",
-      "source_url": "https://blog.naver.com/mox2k/224539289454",
-      "primary_url": "https://blog.naver.com/mox2k/224539289454",
-      "direct_form_urls": [
-        "https://form.naver.com/response/1TTeccTgivR",
-        "https://form.naver.com/response/GH9ltBBWh5l",
-        "https://form.naver.com/response/7ho74x9OJCW",
-        "https://form.naver.com/response/DAhX93p4ohH",
-        "https://form.naver.com/response/8AvK2gRNnfR",
-        "https://forms.gle/zmmpwePiV91vwBS26"
-      ],
-      "official_urls": [],
-      "has_direct_form": true,
-      "is_roundup": true,
-      "prizes": [
-        "치킨/피자/버거 (3만원)",
-        "모바일 기프티콘"
-      ],
-      "winner_count": "20명",
-      "reward_type": "lottery",
-      "reward_rank": 1,
-      "reward_label": "🎲 추첨 지급",
-      "deadline": "~1/10 (D-8)",
-      "days_left": 8,
-      "categories": [
-        "food_gifticon",
-        "cash_voucher",
-        "public_survey"
-      ],
-      "primary_category": "cash_voucher",
-      "required_info": [
-        "구글폼",
-        "이름·전화번호",
-        "설문응답",
-        "퀴즈참여"
-      ],
-      "warnings": [],
-      "simplicity_score": 100,
-      "simplicity_tier": "ultra_simple",
-      "simplicity_label": "⚡ 초간단 (이름·번호/무로그인)",
-      "quiz_hint": "",
-      "is_public_org": true,
-      "direct_link_count": 6
-    },
-    {
       "id": "a65458da1dc5",
       "title": "설문·퀴즈 이벤트 8개 모음, 네이버페이·커피·상품권 (1/3 마감 2개)",
       "summary": "새해에 챙길 수 있는 설문·퀴즈·공모 이벤트 8개 를 마감일 순으로 모았습니다.",
@@ -2230,231 +2252,6 @@
       "direct_link_count": 7
     },
     {
-      "id": "174e372461c7",
-      "title": "[1/1] 무료 이벤트 8건 · 추천 2 · 마감임박 2",
-      "summary": "2027년 1월 1일 금요일 12:20 기준, 확인한 무료 이벤트는 8건, 확정 경품 인원은 합계 1,947명입니다. 새해 첫 리스트는 1월 마감 이벤트로 — 현대자동차(1,150명)·행정안전부(454명)·부산관광공사(150명)·수달코리아(108명)가 크게 열려 있습니다.",
-      "published_at": "2027-01-01T12:27:38.186000+09:00",
-      "published_display": "01/01 12:27",
-      "source_type": "naver_blog",
-      "source_name": "네이버 블로그 · 레옹틀러",
-      "source_url": "https://blog.naver.com/leontlre/224539218106",
-      "primary_url": "https://blog.naver.com/leontlre/224539218106",
-      "direct_form_urls": [
-        "https://form.naver.com/response/1I1QjQVzdER",
-        "https://form.naver.com/response/APdqZKtiNhC",
-        "https://form.naver.com/response/FJ79E5yC8NY",
-        "https://form.naver.com/response/JF5JNqldAvq"
-      ],
-      "official_urls": [
-        "https://modu.go.kr/fron/jdgmn/jdgmnView.do?menu_id=392&qustnr_id=a7461c3cb5404153a79dc5da60a20b8b",
-        "https://modu.go.kr/fron/jdgmn/jdgmnView.do?menu_id=392&#38;qustnr_id=a7461c3cb5404153a79dc5da60a20b8b",
-        "https://www.hyundai.com/kr/ko/event/event-myhyundai-push-notification-2026",
-        "https://daegu.go.kr/front/quiz/responseQuiz.do?round=385"
-      ],
-      "has_direct_form": true,
-      "is_roundup": true,
-      "prizes": [
-        "커피 기프티콘 (3만원)",
-        "치킨/피자/버거",
-        "백화점/마트 상품권",
-        "모바일 기프티콘"
-      ],
-      "winner_count": "1,947명",
-      "reward_type": "lottery",
-      "reward_rank": 1,
-      "reward_label": "🎲 추첨 지급",
-      "deadline": "~1/3 (D-1)",
-      "days_left": 1,
-      "categories": [
-        "food_gifticon",
-        "cash_voucher",
-        "public_survey"
-      ],
-      "primary_category": "food_gifticon",
-      "required_info": [
-        "네이버폼",
-        "이름·전화번호",
-        "설문응답",
-        "퀴즈참여"
-      ],
-      "warnings": [],
-      "simplicity_score": 100,
-      "simplicity_tier": "ultra_simple",
-      "simplicity_label": "⚡ 초간단 (이름·번호/무로그인)",
-      "quiz_hint": "· 참여: 네이버폼에서 초성 퀴즈 정답(멀티 스프레이)과 사용처 한 줄, 개인정보 입력 후 제출",
-      "is_public_org": true,
-      "direct_link_count": 8
-    },
-    {
-      "id": "c8c18d346ef5",
-      "title": "무료 쿠폰·해피콘 퀴즈 3곳 (~1/14)",
-      "summary": "안녕하세요! 새해 첫날 아침입니다. 어제(2026년 12월 31일) 응모를 마친 건은 총 6건인데, 그중 3건(코레일 국민투표·한의약 웹진·석유사랑 퀴즈)은 어제 마감되었어요.",
-      "published_at": "2027-01-01T12:22:50.960000+09:00",
-      "published_display": "01/01 12:22",
-      "source_type": "naver_blog",
-      "source_name": "네이버 블로그 · 윤뚱",
-      "source_url": "https://blog.naver.com/ysh9118/224539213244",
-      "primary_url": "https://form.naver.com/response/8vxeIC8p6rW",
-      "direct_form_urls": [
-        "https://form.naver.com/response/8vxeIC8p6rW"
-      ],
-      "official_urls": [
-        "https://airtransport.or.kr/SAF_quiz_event.html"
-      ],
-      "has_direct_form": true,
-      "is_roundup": false,
-      "prizes": [
-        "스타벅스 (5천원)",
-        "커피 기프티콘",
-        "현금/포인트",
-        "모바일 기프티콘"
-      ],
-      "winner_count": "60명",
-      "reward_type": "lottery",
-      "reward_rank": 1,
-      "reward_label": "🎲 추첨 지급",
-      "deadline": "~1/12 (D-10)",
-      "days_left": 10,
-      "categories": [
-        "food_gifticon",
-        "cash_voucher",
-        "public_survey"
-      ],
-      "primary_category": "food_gifticon",
-      "required_info": [
-        "무로그인",
-        "구글폼",
-        "이름·전화번호",
-        "퀴즈참여"
-      ],
-      "warnings": [],
-      "simplicity_score": 100,
-      "simplicity_tier": "ultra_simple",
-      "simplicity_label": "⚡ 초간단 (이름·번호/무로그인)",
-      "quiz_hint": "",
-      "is_public_org": true,
-      "direct_link_count": 2
-    },
-    {
-      "id": "e74041dc73d9",
-      "title": "1월 마감 ! 로그인 ❌ 공공기관 설문 퀴즈 이벤트!! -정답 힌트○ - 업데이트 완료(1.2)",
-      "summary": "[공지] 1월 마감 ! 로그인 ❌ 공공기관 설문 퀴즈 이벤트!! -정답 힌트○ - 업데이트 완료(1.2) 2027년 1월 공공기관 설문·퀴즈",
-      "published_at": "2027-01-01T11:28:48.765000+09:00",
-      "published_display": "01/01 11:28",
-      "source_type": "naver_blog",
-      "source_name": "네이버 블로그 · 오후참새",
-      "source_url": "https://blog.naver.com/slowbird-/224539157024",
-      "primary_url": "https://blog.naver.com/slowbird-/224539157024",
-      "direct_form_urls": [
-        "https://form.naver.com/response/3MpgPjaaFIb",
-        "https://docs.google.com/forms/d/e/1FAIpQLSdhf4ROobEDr8sOL6XPoiycMbUzkPrBm5qR-v3DNCbay_g-oQ/viewform",
-        "https://docs.google.com/forms/d/e/1FAIpQLSdSkvKzwvrY3O0rTYwO4cr0GV595I_cgC6MEWEx0QG-C82gPg/viewform",
-        "https://form.naver.com/response/FIwQ758h4Yt",
-        "https://form.naver.com/response/FJ79E5yC8NY",
-        "https://form.naver.com/response/j36IRASjSb",
-        "https://docs.google.com/forms/d/e/1FAIpQLSd3rbBoEpR9TrSgZz-jen6KpsFy11g1o3d9N9kP2i7AgmaAhw/viewform",
-        "https://form.naver.com/response/JYEFNB3PWv4"
-      ],
-      "official_urls": [
-        "https://sv.nise.go.kr/AAABcA",
-        "https://sv.nise.go.kr/AAABbq",
-        "https://www.i815.or.kr/upload/kr/magazine/magazine/97/event.html",
-        "https://www.icouncil.go.kr/quiz/quizEntryRegForm.do?quiz_seq=80",
-        "https://www.kbchwebzine.or.kr/272"
-      ],
-      "has_direct_form": true,
-      "is_roundup": true,
-      "prizes": [
-        "스타벅스 (1만원)",
-        "네이버페이",
-        "모바일 기프티콘"
-      ],
-      "winner_count": "10명",
-      "reward_type": "lottery",
-      "reward_rank": 1,
-      "reward_label": "🎲 추첨 지급",
-      "deadline": "~1/3 (D-1)",
-      "days_left": 1,
-      "categories": [
-        "food_gifticon",
-        "cash_voucher",
-        "public_survey"
-      ],
-      "primary_category": "public_survey",
-      "required_info": [
-        "무로그인",
-        "구글폼",
-        "설문응답",
-        "퀴즈참여"
-      ],
-      "warnings": [],
-      "simplicity_score": 100,
-      "simplicity_tier": "ultra_simple",
-      "simplicity_label": "⚡ 초간단 (이름·번호/무로그인)",
-      "quiz_hint": "정답: ① 300만 원 ② 꽁머니 ③ 친구들과 돈을 걸고 승패에 따라 나누어 갖기 ④ 도박을 멈추고 보호자나 전문기관에 도움을 요청한다 ⑤ 1336",
-      "is_public_org": true,
-      "direct_link_count": 13
-    },
-    {
-      "id": "ee3c84160f5c",
-      "title": "[천사두두] 2027 새해 첫날, 지금 바로 응모 가능한 경품 이벤트 11선 총정리 (1월 1일 기준)",
-      "summary": "안녕하세요, 천사두두예요! 2027년 새해가 밝았어요. 새해 첫날부터 놓치면 아까운 공공기관·지자체 경품 이벤트 11선을 공식 페이지에서 직접 하나하나 확인해서 싹 정리해 봤어요.",
-      "published_at": "2027-01-01T11:23:54.337000+09:00",
-      "published_display": "01/01 11:23",
-      "source_type": "naver_blog",
-      "source_name": "네이버 블로그 · 천사두두",
-      "source_url": "https://blog.naver.com/zergle83/224539151640",
-      "primary_url": "https://blog.naver.com/zergle83/224539151640",
-      "direct_form_urls": [
-        "https://form.naver.com/response/3MpgPjaaFIb",
-        "https://form.naver.com/response/FJ79E5yC8NY",
-        "https://form.naver.com/response/GH9ltBBWh5l",
-        "https://form.naver.com/response/LILts6UZ5hc",
-        "https://form.naver.com/response/4YFsW9kHEbL"
-      ],
-      "official_urls": [
-        "https://mvoting.seoul.go.kr/100157",
-        "https://www.i815.or.kr/upload/kr/magazine/magazine/97/event.html",
-        "https://www.icouncil.go.kr/quiz/quizEntryRegForm.do?quiz_seq=80",
-        "https://www.kca.kr/Media_Issue_Trend/vol77/event.html"
-      ],
-      "has_direct_form": true,
-      "is_roundup": true,
-      "prizes": [
-        "스타벅스 (1만원)",
-        "커피 기프티콘",
-        "편의점 상품권",
-        "모바일 기프티콘"
-      ],
-      "winner_count": "10명",
-      "reward_type": "lottery",
-      "reward_rank": 1,
-      "reward_label": "🎲 추첨 지급",
-      "deadline": "~1/3 (D-1)",
-      "days_left": 1,
-      "categories": [
-        "food_gifticon",
-        "cash_voucher",
-        "public_survey"
-      ],
-      "primary_category": "food_gifticon",
-      "required_info": [
-        "네이버폼",
-        "이름·전화번호",
-        "설문응답",
-        "퀴즈참여"
-      ],
-      "warnings": [
-        "SNS 확인"
-      ],
-      "simplicity_score": 100,
-      "simplicity_tier": "ultra_simple",
-      "simplicity_label": "⚡ 초간단 (이름·번호/무로그인)",
-      "quiz_hint": "TIP! 정답은 ②-③-① — ② 2·8독립선언(1919) → ③ 신규식·쑨원 회담(1921) → ① 이봉창 의사의 도쿄 의거(1932) 순서예요.",
-      "is_public_org": true,
-      "direct_link_count": 9
-    },
-    {
       "id": "838aadb42ed6",
       "title": "2027년 1월 1일 기준 응모 가능한 공공기관 무료 경품 퀴즈·설문 5선",
       "summary": "1월 1일 기준 응모 가능, 새해 첫 무료 경품 퀴즈·설문 5곳 2027년 1월 1일 오늘 기준으로 바로 응모할 수 있는 공공기관·지자체 무료 경품 이벤트가 5곳 있습니다. 🎁 가장 빠른 곳은 1월 3일 밤에 마감하고, 경품이 가장 큰 곳은 LG 스탠바이미 2와 CGV 2인 패키지 등 총...",
@@ -2500,58 +2297,6 @@
       "quiz_hint": "",
       "is_public_org": true,
       "direct_link_count": 0
-    },
-    {
-      "id": "3b2e101a5fb1",
-      "title": "💎 [01/03~01/10 마감] 행안부 키보드·네페 1만원·배민 5만원 등 연말연시 알짜 경품 TOP 5 모음!",
-      "summary": "로그인이나 간단한 조건이 살짝 들어가지만, 그만큼 경품 규모도 크고 당첨 확률까지 챙길 수 있는 알짜 이벤트 5가지를 한데 모아봤어요! 😊 구글이나 네이버 계정만 되어 있으면 1분 만에 끝나는 것부터, 살짝 손이 가는 대신 경쟁률이 낮은 알짜까지 골고루 추렸으니 편한 것부터 골라 참여해 보세요.",
-      "published_at": "2027-01-01T23:06:09.402000+09:00",
-      "published_display": "01/01 23:06",
-      "source_type": "naver_blog",
-      "source_name": "네이버 블로그 · 용파파",
-      "source_url": "https://blog.naver.com/98violet_yj/224539836639",
-      "primary_url": "https://blog.naver.com/98violet_yj/224539836639",
-      "direct_form_urls": [
-        "https://form.naver.com/response/KPHI7f3KADj",
-        "https://form.naver.com/response/HV3TcuT41Cz"
-      ],
-      "official_urls": [
-        "https://modu.go.kr/fron/jdgmn/jdgmnView.do?qustnr_id=a7461c3cb5404153a79dc5da60a20b8b"
-      ],
-      "has_direct_form": true,
-      "is_roundup": true,
-      "prizes": [
-        "커피 기프티콘 (1만원)",
-        "배달 상품권",
-        "치킨/피자/버거",
-        "네이버페이"
-      ],
-      "winner_count": "4명",
-      "reward_type": "lottery",
-      "reward_rank": 1,
-      "reward_label": "🎲 추첨 지급",
-      "deadline": "~1/3 (D-1)",
-      "days_left": 1,
-      "categories": [
-        "food_gifticon",
-        "cash_voucher",
-        "public_survey"
-      ],
-      "primary_category": "food_gifticon",
-      "required_info": [
-        "구글폼",
-        "설문응답",
-        "퀴즈참여"
-      ],
-      "warnings": [
-        "로그인 필요 가능"
-      ],
-      "simplicity_score": 99,
-      "simplicity_tier": "ultra_simple",
-      "simplicity_label": "⚡ 초간단 (이름·번호/무로그인)",
-      "quiz_hint": "💡 퀴즈 정답 힌트 : Q1 300만 원 / Q2 꽁머니 / Q3 친구들과 돈을 걸고 승패에 따라 나누어 갖기 / Q4 도박을 멈추고 보호자나 전문기관에 도움을 요청한다 / Q5 1336",
-      "is_public_org": true,
-      "direct_link_count": 3
     },
     {
       "id": "e68754e278e0",
@@ -2608,57 +2353,6 @@
       "quiz_hint": "",
       "is_public_org": true,
       "direct_link_count": 7
-    },
-    {
-      "id": "0f005b0bcb48",
-      "title": "✨2027년 1월 1일 이벤트 응모 정리",
-      "summary": "[국가정보원] 제697회 추리퀴즈 - 송년회가 너무 많아 기간: 2026.12.23 ~ 2027.01.13",
-      "published_at": "2027-01-01T21:27:20.765000+09:00",
-      "published_display": "01/01 21:27",
-      "source_type": "naver_blog",
-      "source_name": "네이버 블로그 · 쮸",
-      "source_url": "https://blog.naver.com/crispirol/224539735796",
-      "primary_url": "https://docs.google.com/forms/d/e/1FAIpQLSfRwIWmkloB9ZRvtzUnLjBv2OpwNDDo1hsM7v0JVPH-XX_7hA/viewform",
-      "direct_form_urls": [
-        "https://docs.google.com/forms/d/e/1FAIpQLSfRwIWmkloB9ZRvtzUnLjBv2OpwNDDo1hsM7v0JVPH-XX_7hA/viewform"
-      ],
-      "official_urls": [
-        "https://www.nis.go.kr/CM/1_5_1/view.do?seq=3760&currentPage=1&selectBox=&searchKeyword=&fromDate=&toDate=",
-        "https://www.nis.go.kr/CM/1_5_1/view.do?seq=3760&#38;currentPage=1&#38;selectBox=&#38;searchKeyword=&#38;fromDate=&#38;toDate=",
-        "https://www.1894.or.kr/main/?menu=346&mode=write&no=24",
-        "https://www.1894.or.kr/main/?menu=346&#38;mode=write&#38;no=24"
-      ],
-      "has_direct_form": true,
-      "is_roundup": false,
-      "prizes": [
-        "커피 기프티콘 (1만원)",
-        "치킨/피자/버거",
-        "백화점/마트 상품권",
-        "모바일 기프티콘"
-      ],
-      "winner_count": "8명",
-      "reward_type": "lottery",
-      "reward_rank": 1,
-      "reward_label": "🎲 추첨 지급",
-      "deadline": "본문 확인",
-      "days_left": 30,
-      "categories": [
-        "food_gifticon",
-        "cash_voucher",
-        "public_survey"
-      ],
-      "primary_category": "food_gifticon",
-      "required_info": [
-        "구글폼",
-        "퀴즈참여"
-      ],
-      "warnings": [],
-      "simplicity_score": 95,
-      "simplicity_tier": "ultra_simple",
-      "simplicity_label": "⚡ 초간단 (이름·번호/무로그인)",
-      "quiz_hint": "정답: 용의자 ② (시계 6시 위치 로마숫자가 'VI'가 아닌 거울상 'IV'라 좌우 반전된 사진! 실제로는 9시가 아닌 3시)",
-      "is_public_org": true,
-      "direct_link_count": 5
     },
     {
       "id": "1aaa31f732b9",
@@ -2966,92 +2660,6 @@
       "direct_link_count": 2
     },
     {
-      "id": "a7b6cc144c6c",
-      "title": "네이버폼·구글폼 자동 작성, 뮤즈에게 맡겨도 될까?",
-      "summary": "출처: 뮤즈 생성 이미지 > \"설문 폼 링크만 주면, AI가 알아서 제출까지 해줄까?\"",
-      "published_at": "2027-01-01T12:22:55.782000+09:00",
-      "published_display": "01/01 12:22",
-      "source_type": "naver_blog",
-      "source_name": "네이버 블로그 · 주린 아이꾸럭",
-      "source_url": "https://blog.naver.com/day_by_day_diary/224539213318",
-      "primary_url": "https://blog.naver.com/day_by_day_diary/224539213318",
-      "direct_form_urls": [],
-      "official_urls": [],
-      "has_direct_form": false,
-      "is_roundup": false,
-      "prizes": [
-        "경품/기프티콘"
-      ],
-      "winner_count": "",
-      "reward_type": "lottery",
-      "reward_rank": 1,
-      "reward_label": "🎲 추첨 지급",
-      "deadline": "본문 확인",
-      "days_left": 30,
-      "categories": [
-        "food_gifticon",
-        "public_survey"
-      ],
-      "primary_category": "food_gifticon",
-      "required_info": [
-        "구글폼",
-        "이름·전화번호",
-        "설문응답"
-      ],
-      "warnings": [],
-      "simplicity_score": 81,
-      "simplicity_tier": "ultra_simple",
-      "simplicity_label": "⚡ 초간단 (이름·번호/무로그인)",
-      "quiz_hint": "",
-      "is_public_org": true,
-      "direct_link_count": 0
-    },
-    {
-      "id": "30e42da23e6b",
-      "title": "2027 공주 군밤축제 일정과 무료입장｜1월 20~24일 화로 군밤 체험, 짬뽕·인절미 1박 2일 코스",
-      "summary": "안녕하세요. 공짜에 진심인 꽁자씨예요. 🧧 공주에 간다고 하니 왕릉부터 보라는데, 제 눈은 벌써 짬뽕 그릇에 가 있어요. 백제 임금님도 제 배고픔은 이해해 주실 거예요.",
-      "published_at": "2027-01-01T20:39:50.697000+09:00",
-      "published_display": "01/01 20:39",
-      "source_type": "naver_blog",
-      "source_name": "네이버 블로그 · 꽁자씨",
-      "source_url": "https://blog.naver.com/kkongjassi/224539687709",
-      "primary_url": "https://blog.naver.com/kkongjassi/224539687709",
-      "direct_form_urls": [],
-      "official_urls": [
-        "https://mediahub.seoul.go.kr/archives/188537",
-        "https://encykorea.aks.ac.kr/Article/E0004450",
-        "https://www.gongju.go.kr/hanok/sub07_01.do",
-        "https://www.gongju.go.kr/tour/sub07_03_02.do"
-      ],
-      "has_direct_form": false,
-      "is_roundup": false,
-      "prizes": [
-        "경품/기프티콘"
-      ],
-      "winner_count": "",
-      "reward_type": "lottery",
-      "reward_rank": 1,
-      "reward_label": "🎲 추첨 지급",
-      "deadline": "본문 확인",
-      "days_left": 30,
-      "categories": [
-        "food_gifticon",
-        "public_survey"
-      ],
-      "primary_category": "food_gifticon",
-      "required_info": [
-        "이름·전화번호",
-        "퀴즈참여"
-      ],
-      "warnings": [],
-      "simplicity_score": 77,
-      "simplicity_tier": "ultra_simple",
-      "simplicity_label": "⚡ 초간단 (이름·번호/무로그인)",
-      "quiz_hint": "",
-      "is_public_org": true,
-      "direct_link_count": 4
-    },
-    {
       "id": "fe9104410e11",
       "title": "💎 조건은 조금, 경품은 큼! 신세계·치킨·스초생·후드집업 2,256명 알짜 이벤트 TOP 5",
       "summary": "영하로 뚝 떨어진 2027년 새해 첫날, 따뜻한 집에서 가볍게 도전하기 좋은 알짜 이벤트 5가지를 한 번에 모아왔어요. 회원가입이나 유튜브 댓글 같은 간단한 조건이 조금 붙지만, 당첨 인원이나 경품 규모가 꽤 큼직해서 챙겨볼 만한 것들만 골랐답니다.",
@@ -3150,48 +2758,6 @@
       "direct_link_count": 1
     },
     {
-      "id": "7a2a5b49250a",
-      "title": "AI 에이전트로 현실적으로 돈 아끼고 수익 만드는 9가지 방법｜계정 정지 걱정 없는 활용 팁 총정리",
-      "summary": "요즘 AI 에이전트(예: 피클AI 등)를 활용해 부수입이나 생활 혜택을 챙기려는 관심이 커지고 있습니다. 다만 네이버·쿠팡처럼 자동 로그인을 제한하는 플랫폼에서 무리하게 자동 작업을 돌리면 계정 보호조치나 정지 위험이 생길 수 있습니다. 그래서 오늘은 계정 제재 걱정 없이, 현실적으로 내...",
-      "published_at": "2027-01-02T02:37:27.744000+09:00",
-      "published_display": "01/02 02:37",
-      "source_type": "naver_blog",
-      "source_name": "네이버 블로그 · funnyhihi",
-      "source_url": "https://blog.naver.com/funnyhihi/224539994346",
-      "primary_url": "https://blog.naver.com/funnyhihi/224539994346",
-      "direct_form_urls": [],
-      "official_urls": [],
-      "has_direct_form": false,
-      "is_roundup": false,
-      "prizes": [
-        "현금/포인트",
-        "모바일 기프티콘"
-      ],
-      "winner_count": "",
-      "reward_type": "lottery",
-      "reward_rank": 1,
-      "reward_label": "🎲 추첨 지급",
-      "deadline": "본문 확인",
-      "days_left": 30,
-      "categories": [
-        "food_gifticon",
-        "cash_voucher",
-        "public_survey"
-      ],
-      "primary_category": "food_gifticon",
-      "required_info": [
-        "설문응답",
-        "퀴즈참여"
-      ],
-      "warnings": [],
-      "simplicity_score": 71,
-      "simplicity_tier": "ultra_simple",
-      "simplicity_label": "⚡ 초간단 (이름·번호/무로그인)",
-      "quiz_hint": "",
-      "is_public_org": true,
-      "direct_link_count": 0
-    },
-    {
       "id": "23feaa7555a6",
       "title": "🎁 조건은 조금, 경품은 큼 한 번에 챙겨가는 탑5",
       "summary": "오늘 챙겨 갈 만한 알짜 경품 모아 왔어요! 이번엔 참여 전에 살짝 확인할 것들이 있어요. 카카오톡 채널 추가, 회원가입, SNS 댓글처럼 조건이 조금씩 있는 이벤트예요.",
@@ -3237,47 +2803,6 @@
       "quiz_hint": "",
       "is_public_org": true,
       "direct_link_count": 0
-    },
-    {
-      "id": "8a57cb6e6b3e",
-      "title": "1월 2일 앱테크 퀴즈 정답 모음 | 신한 쏠퀴즈·KB스타뱅킹·하나원큐·케이뱅크·토스 1등찍기 총정리 (+오늘의 상식)",
-      "summary": "안녕하세요! 2027년 1월 2일 토요일, 오전 5시 기준으로 확인된 오늘의 앱테크 퀴즈 정답을 한 번에 정리했어요. ☑️ 신한 쏠퀴즈 '양'·퀴즈팡팡 '5천원'·KB스타퀴즈 '18세'·하나원큐 '크로스바'·케이뱅크 '주산'까지 13개 앱 19개 항목을 2곳 이상 교차 검증으로 담았고, 토...",
-      "published_at": "2027-01-02T06:34:47.656000+09:00",
-      "published_display": "01/02 06:34",
-      "source_type": "naver_blog",
-      "source_name": "네이버 블로그 · 나무늘보군",
-      "source_url": "https://blog.naver.com/songlab/224540066185",
-      "primary_url": "https://blog.naver.com/songlab/224540066185",
-      "direct_form_urls": [],
-      "official_urls": [
-        "https://cardpoint.or.kr"
-      ],
-      "has_direct_form": false,
-      "is_roundup": false,
-      "prizes": [
-        "경품 5천원"
-      ],
-      "winner_count": "",
-      "reward_type": "lottery",
-      "reward_rank": 1,
-      "reward_label": "🎲 추첨 지급",
-      "deadline": "본문 확인",
-      "days_left": 30,
-      "categories": [
-        "cash_voucher",
-        "public_survey"
-      ],
-      "primary_category": "cash_voucher",
-      "required_info": [
-        "퀴즈참여"
-      ],
-      "warnings": [],
-      "simplicity_score": 69,
-      "simplicity_tier": "simple",
-      "simplicity_label": "👍 간단 참여 (설문·퀴즈)",
-      "quiz_hint": "1월 2일 앱테크 퀴즈 정답 모음 | 신한 쏠퀴즈·KB스타뱅킹·하나원큐·케이뱅크·토스 1등찍기 총정리 (+오늘의 상식)",
-      "is_public_org": true,
-      "direct_link_count": 1
     },
     {
       "id": "c05cc56a1233",
@@ -3496,51 +3021,6 @@
       "direct_link_count": 3
     },
     {
-      "id": "d82d789bf112",
-      "title": "25. 2027년 1월 3, 10일 마감 공공·금융기관 블로그 이벤트 2건 정답 (재정경제부·Sh수협보험)",
-      "summary": "2027년 1월 3일부터 10일까지 차례로 마감되는 네이버 블로그 댓글·퀴즈 이벤트 2건이다. 둘 다 네이버 계정으로 블로그 댓글만 남기면 끝나는 방식이고, 커피 쿠폰부터 투썸플레이스 1만 원권까지 총 30명을 추첨한다. (2027년 1월 2일 확인 기준)",
-      "published_at": "2027-01-02T02:19:46.366000+09:00",
-      "published_display": "01/02 02:19",
-      "source_type": "naver_blog",
-      "source_name": "네이버 블로그 · 수정화",
-      "source_url": "https://blog.naver.com/tjddms0523_/224539986605",
-      "primary_url": "https://blog.naver.com/tjddms0523_/224539986605",
-      "direct_form_urls": [],
-      "official_urls": [
-        "https://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000080301&menuNo=4010100",
-        "https://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&#38;searchNttId1=MOSF_000000000080301&#38;menuNo=4010100"
-      ],
-      "has_direct_form": false,
-      "is_roundup": false,
-      "prizes": [
-        "커피 기프티콘 (1만원)"
-      ],
-      "winner_count": "30명",
-      "reward_type": "lottery",
-      "reward_rank": 1,
-      "reward_label": "🎲 추첨 지급",
-      "deadline": "~1/31 (D-29)",
-      "days_left": 29,
-      "categories": [
-        "food_gifticon",
-        "cash_voucher",
-        "public_survey"
-      ],
-      "primary_category": "public_survey",
-      "required_info": [
-        "퀴즈참여"
-      ],
-      "warnings": [
-        "SNS 확인"
-      ],
-      "simplicity_score": 55,
-      "simplicity_tier": "simple",
-      "simplicity_label": "👍 간단 참여 (설문·퀴즈)",
-      "quiz_hint": "정답은 3대 민생 프로젝트다.",
-      "is_public_org": true,
-      "direct_link_count": 2
-    },
-    {
       "id": "e1352fdd45be",
       "title": "틱톡(TikTok) 신규 가입하면 2.5만 원이 공짜? 5분 컷 짠테크 꿀팁 대방출!",
       "summary": "1월3일까지 현시간기준 약 31시간정도 초대금액펌핑 타임타겟이 떠서 추천드립니다",
@@ -3585,82 +3065,34 @@
       "direct_link_count": 0
     },
     {
-      "id": "31664a014729",
-      "title": "[앱테크] 1월 출석체크 앱 공유 + 1월 진행 이벤트 모음(+12월부터 진행중인 이벤트)",
-      "summary": "같이 즐겁게 짠테크해용 ㅎㅎ [앱테크/절약] 육육걸즈, 가내스라, 퍼빗 출석체크 포인트로 의류비 절약(25년 10월기준)",
-      "published_at": "2027-01-01T23:06:42.621000+09:00",
-      "published_display": "01/01 23:06",
+      "id": "100a76b166c2",
+      "title": "삼성증권 ISA 통장 하나 더 만들었더니 세금이 결국 달라졌다는데",
+      "summary": "이거 실화? 통장 하나 더 만든다고 내는 세금이 달라진다는 게 진짜일까요. 요즘 주변에서 ISA 계좌 얘기가 부쩍 많이 들립니다. 적금이나 주식 투자를 하면서 세금 혜택까지 챙기고 싶은 분들이라면 한 번쯤 이름은 들어보셨을 텐데요, 막상 어느 증권사에서 어떻게 만들어야 하는지는 헷갈리는 경...",
+      "published_at": "2027-01-01T23:32:20.896000+09:00",
+      "published_display": "01/01 23:32",
       "source_type": "naver_blog",
-      "source_name": "네이버 블로그 · 규잉",
-      "source_url": "https://blog.naver.com/kyuing2020/224539837178",
-      "primary_url": "https://blog.naver.com/kyuing2020/224539837178",
+      "source_name": "네이버 블로그 · 오늘의원픽",
+      "source_url": "https://blog.naver.com/today_onepick/224539863127",
+      "primary_url": "https://blog.naver.com/today_onepick/224539863127",
       "direct_form_urls": [],
-      "official_urls": [
-        "https://www-stage.gasapp.co.kr/event/mydataOpenAlarm"
-      ],
+      "official_urls": [],
       "has_direct_form": false,
       "is_roundup": false,
       "prizes": [
-        "편의점 상품권 (3만원)",
-        "현금/포인트"
+        "경품/기프티콘"
       ],
-      "winner_count": "4500명",
+      "winner_count": "",
       "reward_type": "lottery",
       "reward_rank": 1,
       "reward_label": "🎲 추첨 지급",
-      "deadline": "~1/3 (D-1)",
-      "days_left": 1,
+      "deadline": "선착순 (조기마감 주의)",
+      "days_left": 2,
       "categories": [
-        "food_gifticon",
-        "cash_voucher"
-      ],
-      "primary_category": "food_gifticon",
-      "required_info": [
-        "퀴즈참여"
-      ],
-      "warnings": [],
-      "simplicity_score": 53,
-      "simplicity_tier": "simple",
-      "simplicity_label": "👍 간단 참여 (설문·퀴즈)",
-      "quiz_hint": "",
-      "is_public_org": false,
-      "direct_link_count": 1
-    },
-    {
-      "id": "e287fcace978",
-      "title": "2027년 DB손해보험 새해 이벤트 총정리｜즉석당첨 4종(신세계 3만원·올리브영·메가커피·네이버페이)",
-      "summary": "새해 첫날부터 바로 참여할 수 있는 DB손해보험 2027년 이벤트가 열렸어요!",
-      "published_at": "2027-01-01T17:18:34.817000+09:00",
-      "published_display": "01/01 17:18",
-      "source_type": "naver_blog",
-      "source_name": "네이버 블로그 · 돈워리비해피",
-      "source_url": "https://blog.naver.com/mgmg4885-/224539506476",
-      "primary_url": "https://blog.naver.com/mgmg4885-/224539506476",
-      "direct_form_urls": [],
-      "official_urls": [
-        "https://dbins-promy.com/event202701"
-      ],
-      "has_direct_form": false,
-      "is_roundup": false,
-      "prizes": [
-        "커피 기프티콘 (3만원)",
-        "편의점 상품권",
-        "배달 상품권",
-        "네이버페이"
-      ],
-      "winner_count": "30명",
-      "reward_type": "lottery",
-      "reward_rank": 1,
-      "reward_label": "🎲 추첨 지급",
-      "deadline": "본문 확인",
-      "days_left": 30,
-      "categories": [
-        "food_gifticon",
         "cash_voucher"
       ],
       "primary_category": "cash_voucher",
       "required_info": [
-        "퀴즈참여"
+        "이름·전화번호"
       ],
       "warnings": [],
       "simplicity_score": 53,
@@ -3668,7 +3100,7 @@
       "simplicity_label": "👍 간단 참여 (설문·퀴즈)",
       "quiz_hint": "",
       "is_public_org": false,
-      "direct_link_count": 1
+      "direct_link_count": 0
     },
     {
       "id": "f8c4af4893e9",
@@ -3760,6 +3192,45 @@
       "direct_link_count": 1
     },
     {
+      "id": "28801ff083ce",
+      "title": "삼세페 기간 2027 할인율 쿠폰 혜택 다품목 패키지 혼수 이사 총정리",
+      "summary": "2027년 새해 첫날인 1월 1일부터 제7회 삼성전자 세일 페스타(삼세페)가 전국 삼성스토어와 삼성닷컴에서 동시에 막을 올렸습니다. 올해는 사상 처음으로 최신 자급제 스마트폰까지 다품목 혜택에 포함되며 총 23개 품목으로 규모가 커졌는데요.",
+      "published_at": "2027-01-01T23:39:12.194000+09:00",
+      "published_display": "01/01 23:39",
+      "source_type": "naver_blog",
+      "source_name": "네이버 블로그 · 비즈픽커",
+      "source_url": "https://blog.naver.com/gondor260825/224539870057",
+      "primary_url": "https://blog.naver.com/gondor260825/224539870057",
+      "direct_form_urls": [],
+      "official_urls": [],
+      "has_direct_form": false,
+      "is_roundup": false,
+      "prizes": [
+        "현금/포인트 (00만원)"
+      ],
+      "winner_count": "",
+      "reward_type": "lottery",
+      "reward_rank": 1,
+      "reward_label": "🎲 추첨 지급",
+      "deadline": "~1/31 (D-29)",
+      "days_left": 29,
+      "categories": [
+        "food_gifticon",
+        "cash_voucher"
+      ],
+      "primary_category": "food_gifticon",
+      "required_info": [
+        "단순 참여"
+      ],
+      "warnings": [],
+      "simplicity_score": 45,
+      "simplicity_tier": "check_needed",
+      "simplicity_label": "🔎 참여조건 확인",
+      "quiz_hint": "",
+      "is_public_org": false,
+      "direct_link_count": 0
+    },
+    {
       "id": "a81f910beddc",
       "title": "H몰 밸런스 게임이벤트(적립금 1천원 1천명/일+@)추첨~01.05",
       "summary": "이벤트 기간 : 2027.01.01~2027.01.05 당첨자 발표 : 2027.01.07",
@@ -3833,48 +3304,6 @@
       "primary_category": "food_gifticon",
       "required_info": [
         "댓글참여"
-      ],
-      "warnings": [],
-      "simplicity_score": 45,
-      "simplicity_tier": "check_needed",
-      "simplicity_label": "🔎 참여조건 확인",
-      "quiz_hint": "",
-      "is_public_org": false,
-      "direct_link_count": 0
-    },
-    {
-      "id": "bbf3263c0bb8",
-      "title": "카카오페이 포인트 사용처 현금화 전환 카카오페이머니 차이 및 유효기간 총정리 (2027년 최신)",
-      "summary": "카카오페이로 결제하거나 이벤트에 참여하면서 적립한 카카오페이 포인트, 어디에 사용해야 할지 몰라 쌓아두고 계신가요? 카카오페이 포인트는 편의점, 카페, 대형마트, 온라인 쇼핑몰 등 다양한 제휴 사용처에서 1포인트당 1원의 가치로 사용할 수 있습니다.",
-      "published_at": "2027-01-01T15:10:00+09:00",
-      "published_display": "01/01 15:10",
-      "source_type": "naver_blog",
-      "source_name": "네이버 블로그 · 생활연구소",
-      "source_url": "https://blog.naver.com/jinogi0001/224539303095",
-      "primary_url": "https://blog.naver.com/jinogi0001/224539303095",
-      "direct_form_urls": [],
-      "official_urls": [],
-      "has_direct_form": false,
-      "is_roundup": false,
-      "prizes": [
-        "스타벅스",
-        "커피 기프티콘",
-        "편의점 상품권",
-        "카카오페이"
-      ],
-      "winner_count": "",
-      "reward_type": "lottery",
-      "reward_rank": 1,
-      "reward_label": "🎲 추첨 지급",
-      "deadline": "본문 확인",
-      "days_left": 30,
-      "categories": [
-        "food_gifticon",
-        "cash_voucher"
-      ],
-      "primary_category": "cash_voucher",
-      "required_info": [
-        "단순 참여"
       ],
       "warnings": [],
       "simplicity_score": 45,
@@ -3970,49 +3399,6 @@
       "quiz_hint": "",
       "is_public_org": true,
       "direct_link_count": 1
-    },
-    {
-      "id": "e68b28583c3d",
-      "title": "[KFC코리아 · 출입국 홈페이지까지 연이은 해킹!] 2027년 새해 내 개인정보 · 카드 · 배달앱 보안 설정 3분 총점검🔍",
-      "summary": "2026년 연말부터 2027년 새해 첫날까지, 공공기관과 금융권, 유통·외식업계를 가리지 않고 개인정보 유출 및 웹 해킹 소식 이 끊이지 않고 이어지고 있습니다. 오늘(1월 1일) 오전 실시간 검색어 상위권에도 'KFC코리아 개인정보 유출'과 '법무부 출입국 홈페이지 해킹'이 연달아 오르내...",
-      "published_at": "2027-01-01T22:20:00+09:00",
-      "published_display": "01/01 22:20",
-      "source_type": "naver_blog",
-      "source_name": "네이버 블로그 · HELLO INFORMATIO",
-      "source_url": "https://blog.naver.com/tailorroom/224539756170",
-      "primary_url": "https://blog.naver.com/tailorroom/224539756170",
-      "direct_form_urls": [],
-      "official_urls": [],
-      "has_direct_form": false,
-      "is_roundup": false,
-      "prizes": [
-        "현금/포인트",
-        "모바일 기프티콘"
-      ],
-      "winner_count": "",
-      "reward_type": "lottery",
-      "reward_rank": 1,
-      "reward_label": "🎲 추첨 지급",
-      "deadline": "본문 확인",
-      "days_left": 30,
-      "categories": [
-        "food_gifticon",
-        "cash_voucher",
-        "public_survey"
-      ],
-      "primary_category": "food_gifticon",
-      "required_info": [
-        "이름·전화번호"
-      ],
-      "warnings": [
-        "앱/가입 확인필요"
-      ],
-      "simplicity_score": 41,
-      "simplicity_tier": "check_needed",
-      "simplicity_label": "🔎 참여조건 확인",
-      "quiz_hint": "",
-      "is_public_org": true,
-      "direct_link_count": 0
     },
     {
       "id": "bcc19403b80a",
@@ -4444,6 +3830,47 @@
       "direct_link_count": 8
     },
     {
+      "id": "879847dcb91b",
+      "title": "토스 새해 이벤트 미쳤네요..",
+      "summary": "토스 코카콜라 무료 이벤트 총정리! 새해 윷놀이 3번이면 편의점 코카콜라 기프티콘 받는 방법 2027년 새해를 맞아 토스 앱에서 재미있는 이벤트가 진행되고 있어 관심을 모으고 있습니다.",
+      "published_at": "2027-01-02T10:15:38.240000+09:00",
+      "published_display": "01/02 10:15",
+      "source_type": "naver_blog",
+      "source_name": "네이버 블로그 · 정보통",
+      "source_url": "https://blog.naver.com/pshee7239/224540203228",
+      "primary_url": "https://naver.me/5g4DPFfR",
+      "direct_form_urls": [
+        "https://naver.me/5g4DPFfR"
+      ],
+      "official_urls": [],
+      "has_direct_form": true,
+      "is_roundup": false,
+      "prizes": [
+        "편의점 상품권",
+        "모바일 기프티콘"
+      ],
+      "winner_count": "전원 증정",
+      "reward_type": "guaranteed",
+      "reward_rank": 3,
+      "reward_label": "💯 확정 지급 (전원/100%)",
+      "deadline": "본문 확인",
+      "days_left": 30,
+      "categories": [
+        "food_gifticon"
+      ],
+      "primary_category": "food_gifticon",
+      "required_info": [
+        "네이버폼"
+      ],
+      "warnings": [],
+      "simplicity_score": 75,
+      "simplicity_tier": "ultra_simple",
+      "simplicity_label": "⚡ 초간단 (이름·번호/무로그인)",
+      "quiz_hint": "",
+      "is_public_org": false,
+      "direct_link_count": 1
+    },
+    {
       "id": "345535e98374",
       "title": "[인스타]새해맞이 제로서울 팔로우 이벤트(네이버페이 1만원*80명)",
       "summary": "*이벤트 공유 목적의 글이라, 해당 페이지에서 반드시 정보 확인 하셔야 합니다.",
@@ -4489,46 +3916,6 @@
       "quiz_hint": "",
       "is_public_org": false,
       "direct_link_count": 1
-    },
-    {
-      "id": "ca1d90d62e51",
-      "title": "토스 코카콜라 윷 던지기 이벤트 종료 여부와 기프티콘 사용법",
-      "summary": "토스 꽝 없는 윷 던지기 이벤트는 1월 1일 오후부터 이벤트가 끝났어요 다음에 또 만나요라는 안내가 뜨기 시작했어요. 커뮤니티 기준으로 1월 1일 오후 3시 무렵부터 종료 제보가 나왔고, 오후 7시 무렵에는 클리앙과 지름알림에서도 종료 처리됐어요.",
-      "published_at": "2027-01-02T11:34:21.810000+09:00",
-      "published_display": "01/02 11:34",
-      "source_type": "naver_blog",
-      "source_name": "네이버 블로그 · 궁그매",
-      "source_url": "https://blog.naver.com/w_w_w_w_150/224540281721",
-      "primary_url": "https://blog.naver.com/w_w_w_w_150/224540281721",
-      "direct_form_urls": [],
-      "official_urls": [],
-      "has_direct_form": false,
-      "is_roundup": false,
-      "prizes": [
-        "편의점 상품권",
-        "모바일 기프티콘"
-      ],
-      "winner_count": "전원 증정",
-      "reward_type": "guaranteed",
-      "reward_rank": 3,
-      "reward_label": "💯 확정 지급 (전원/100%)",
-      "deadline": "~1/8 (D-6)",
-      "days_left": 6,
-      "categories": [
-        "food_gifticon",
-        "cash_voucher"
-      ],
-      "primary_category": "food_gifticon",
-      "required_info": [
-        "이름·전화번호"
-      ],
-      "warnings": [],
-      "simplicity_score": 59,
-      "simplicity_tier": "simple",
-      "simplicity_label": "👍 간단 참여 (설문·퀴즈)",
-      "quiz_hint": "",
-      "is_public_org": false,
-      "direct_link_count": 0
     },
     {
       "id": "17d1081eb664",
@@ -4707,483 +4094,44 @@
       "direct_link_count": 5
     },
     {
-      "id": "14103ef58400",
-      "title": "평택 고덕 우미린 더 프리미어, 오픈형 발코니와 모델하우스 방문예약 안내",
-      "summary": "※모델하우스 방문 시 명함 사진 꼭 입구에서 보여주셔야합니다※ [분양 안내] 평택 고덕 우미 린 더 프리미어",
-      "published_at": "2027-01-02T11:18:11.755000+09:00",
-      "published_display": "01/02 11:18",
+      "id": "2ff7b1b3bd6c",
+      "title": "[16기 마감 완료|선착순 3명] 서합률 100% 신추이의 뷰티 업계 서류 컨설팅💗",
+      "summary": "[공지] [16기 마감 완료|선착순 3명] 서합률 100% 신추이의 뷰티 업계 서류 컨설팅💗 이 게시글은 다음 기수 모집일에 비공개 처리됩니다.",
+      "published_at": "2027-01-02T10:00:00+09:00",
+      "published_display": "01/02 10:00",
       "source_type": "naver_blog",
-      "source_name": "네이버 블로그 · 푸른하늘",
-      "source_url": "https://blog.naver.com/jjuna1234/224540265202",
-      "primary_url": "https://naver.me/xKywgpiZ",
-      "direct_form_urls": [
-        "https://naver.me/xKywgpiZ"
-      ],
-      "official_urls": [],
-      "has_direct_form": true,
-      "is_roundup": false,
-      "prizes": [
-        "백화점/마트 상품권"
-      ],
-      "winner_count": "",
-      "reward_type": "first_come",
-      "reward_rank": 2,
-      "reward_label": "🏃 선착순 지급",
-      "deadline": "선착순 (조기마감 주의)",
-      "days_left": 2,
-      "categories": [
-        "food_gifticon",
-        "cash_voucher",
-        "public_survey"
-      ],
-      "primary_category": "food_gifticon",
-      "required_info": [
-        "네이버폼"
-      ],
-      "warnings": [],
-      "simplicity_score": 85,
-      "simplicity_tier": "ultra_simple",
-      "simplicity_label": "⚡ 초간단 (이름·번호/무로그인)",
-      "quiz_hint": "",
-      "is_public_org": true,
-      "direct_link_count": 1
-    },
-    {
-      "id": "97629a503a99",
-      "title": "에이치와이) 야쿠르트 1971 제로 1BOX 190ml, 1개 9900원 무배 (소비기한 27.02.10)",
-      "summary": "https://naver.me/FXnIctGA #앱테크 #짠테크 #이벤트 #신규가입 #기프트콘 #스타벅스 #스타벅스이벤트 #지출방어 #무료 #공짜이벤트 #커피쿠폰 #기프티콘 #상품권 #무지출 #가입이벤트 #챌린지 #친구초대 #무료배송 #식비방어 #배송비체험 #생활비방어 #추천인 #추천 #핫...",
-      "published_at": "2027-01-02T11:21:20.380000+09:00",
-      "published_display": "01/02 11:21",
-      "source_type": "naver_blog",
-      "source_name": "네이버 블로그 · 커피한조각",
-      "source_url": "https://blog.naver.com/coffeepiece/224540268373",
-      "primary_url": "https://naver.me/FXnIctGA",
-      "direct_form_urls": [
-        "https://naver.me/FXnIctGA"
-      ],
-      "official_urls": [],
-      "has_direct_form": true,
-      "is_roundup": false,
-      "prizes": [
-        "스타벅스",
-        "커피 기프티콘",
-        "현금/포인트",
-        "모바일 기프티콘"
-      ],
-      "winner_count": "",
-      "reward_type": "first_come",
-      "reward_rank": 2,
-      "reward_label": "🏃 선착순 지급",
-      "deadline": "선착순 (조기마감 주의)",
-      "days_left": 2,
-      "categories": [
-        "food_gifticon",
-        "cash_voucher",
-        "public_survey"
-      ],
-      "primary_category": "food_gifticon",
-      "required_info": [
-        "네이버폼",
-        "설문응답",
-        "퀴즈참여"
-      ],
-      "warnings": [
-        "앱/가입 확인필요"
-      ],
-      "simplicity_score": 79,
-      "simplicity_tier": "simple",
-      "simplicity_label": "👍 간단 참여 (설문·퀴즈)",
-      "quiz_hint": "",
-      "is_public_org": true,
-      "direct_link_count": 1
-    },
-    {
-      "id": "06be65919df5",
-      "title": "가입 없이 폼 제출만 하면 끝! 오늘 마감 경품 줍줍",
-      "summary": "가입 없이 폼 제출만 하면 끝! 오늘 마감 경품 줍줍 관련 썸네일 회원가입이나 앱 설치를 건너뛰고 웹폼·테스트·투표 제출 만으로 응모할 수 있는 경품 이벤트는 연초에도 수요가 높습니다.",
-      "published_at": "2027-01-02T10:21:42.183000+09:00",
-      "published_display": "01/02 10:21",
-      "source_type": "naver_blog",
-      "source_name": "네이버 블로그 · JHK",
-      "source_url": "https://blog.naver.com/seegram/224540208840",
-      "primary_url": "https://naver.me/xjY0pWtD",
-      "direct_form_urls": [
-        "https://naver.me/xjY0pWtD"
-      ],
-      "official_urls": [
-        "https://events.kr/"
-      ],
-      "has_direct_form": true,
-      "is_roundup": false,
-      "prizes": [
-        "경품/기프티콘"
-      ],
-      "winner_count": "",
-      "reward_type": "first_come",
-      "reward_rank": 2,
-      "reward_label": "🏃 선착순 지급",
-      "deadline": "오늘 마감",
-      "days_left": 0,
-      "categories": [
-        "food_gifticon",
-        "cash_voucher",
-        "public_survey"
-      ],
-      "primary_category": "food_gifticon",
-      "required_info": [
-        "구글폼",
-        "이름·전화번호",
-        "설문응답"
-      ],
-      "warnings": [
-        "앱/가입 확인필요",
-        "SNS 확인"
-      ],
-      "simplicity_score": 79,
-      "simplicity_tier": "simple",
-      "simplicity_label": "👍 간단 참여 (설문·퀴즈)",
-      "quiz_hint": "",
-      "is_public_org": true,
-      "direct_link_count": 2
-    },
-    {
-      "id": "92be832c1fed",
-      "title": "루나) 블러키트 6,900원 무배",
-      "summary": "https://naver.me/5K6IuKmz #앱테크 #짠테크 #이벤트 #신규가입 #기프트콘 #스타벅스 #스타벅스이벤트 #지출방어 #무료 #공짜이벤트 #커피쿠폰 #기프티콘 #상품권 #무지출 #가입이벤트 #챌린지 #친구초대 #무료배송 #식비방어 #배송비체험 #생활비방어 #추천인 #추천 #핫...",
-      "published_at": "2027-01-02T11:09:27.052000+09:00",
-      "published_display": "01/02 11:09",
-      "source_type": "naver_blog",
-      "source_name": "네이버 블로그 · 커피한조각",
-      "source_url": "https://blog.naver.com/coffeepiece/224540255908",
-      "primary_url": "https://naver.me/5K6IuKmz",
-      "direct_form_urls": [
-        "https://naver.me/5K6IuKmz"
-      ],
-      "official_urls": [],
-      "has_direct_form": true,
-      "is_roundup": false,
-      "prizes": [
-        "스타벅스 (6,900원)",
-        "커피 기프티콘",
-        "현금/포인트",
-        "모바일 기프티콘"
-      ],
-      "winner_count": "",
-      "reward_type": "first_come",
-      "reward_rank": 2,
-      "reward_label": "🏃 선착순 지급",
-      "deadline": "선착순 (조기마감 주의)",
-      "days_left": 2,
-      "categories": [
-        "food_gifticon",
-        "cash_voucher",
-        "public_survey"
-      ],
-      "primary_category": "food_gifticon",
-      "required_info": [
-        "네이버폼",
-        "설문응답"
-      ],
-      "warnings": [
-        "앱/가입 확인필요"
-      ],
-      "simplicity_score": 71,
-      "simplicity_tier": "simple",
-      "simplicity_label": "👍 간단 참여 (설문·퀴즈)",
-      "quiz_hint": "",
-      "is_public_org": true,
-      "direct_link_count": 1
-    },
-    {
-      "id": "ff922ccb9d91",
-      "title": "해외여행 무료 eSIM, 1/4 마이리얼트립 마이심 이벤트·유럽 이심 고르는 법",
-      "summary": "무료 eSIM 이벤트가 1월 4일 월요일 에 열릴 예정이에요.",
-      "published_at": "2027-01-02T11:10:00+09:00",
-      "published_display": "01/02 11:10",
-      "source_type": "naver_blog",
-      "source_name": "네이버 블로그 · 여행갈까",
-      "source_url": "https://blog.naver.com/doyouwannatrip/224540130492",
-      "primary_url": "https://blog.naver.com/doyouwannatrip/224540130492",
+      "source_name": "네이버 블로그 · 신추이",
+      "source_url": "https://blog.naver.com/tlscndl/224540013935",
+      "primary_url": "https://blog.naver.com/tlscndl/224540013935",
       "direct_form_urls": [],
       "official_urls": [],
       "has_direct_form": false,
       "is_roundup": false,
       "prizes": [
-        "경품/기프티콘"
+        "스타벅스 (1만원)",
+        "모바일 기프티콘"
       ],
-      "winner_count": "",
+      "winner_count": "선착순 3명",
       "reward_type": "first_come",
       "reward_rank": 2,
       "reward_label": "🏃 선착순 지급",
-      "deadline": "~1/4 (D-2)",
-      "days_left": 2,
-      "categories": [
-        "public_survey"
-      ],
-      "primary_category": "public_survey",
-      "required_info": [
-        "이름·전화번호"
-      ],
-      "warnings": [],
-      "simplicity_score": 69,
-      "simplicity_tier": "simple",
-      "simplicity_label": "👍 간단 참여 (설문·퀴즈)",
-      "quiz_hint": "",
-      "is_public_org": true,
-      "direct_link_count": 0
-    },
-    {
-      "id": "7a1d70b5c2dd",
-      "title": "38,000원 상당의 부업 전자책 2권 무료 나눔! 신청자 전원 드립니다",
-      "summary": "[공지] 38,000원 상당의 부업 전자책 2권 무료 나눔! 신청자 전원 드립니다 2027년 새해를 맞아 조금 특별한",
-      "published_at": "2027-01-02T11:17:54.469000+09:00",
-      "published_display": "01/02 11:17",
-      "source_type": "naver_blog",
-      "source_name": "네이버 블로그 · 온달왕자",
-      "source_url": "https://blog.naver.com/inlyh86/224540264899",
-      "primary_url": "https://naver.me/GowSUdVI",
-      "direct_form_urls": [
-        "https://naver.me/GowSUdVI"
-      ],
-      "official_urls": [],
-      "has_direct_form": true,
-      "is_roundup": false,
-      "prizes": [
-        "경품 38,000원"
-      ],
-      "winner_count": "",
-      "reward_type": "first_come",
-      "reward_rank": 2,
-      "reward_label": "🏃 선착순 지급",
-      "deadline": "선착순 (조기마감 주의)",
-      "days_left": 2,
+      "deadline": "~1/9 (D-7)",
+      "days_left": 7,
       "categories": [
         "food_gifticon"
       ],
       "primary_category": "food_gifticon",
       "required_info": [
-        "네이버폼"
+        "구글폼"
       ],
       "warnings": [
         "SNS 확인"
       ],
-      "simplicity_score": 67,
-      "simplicity_tier": "simple",
-      "simplicity_label": "👍 간단 참여 (설문·퀴즈)",
-      "quiz_hint": "",
-      "is_public_org": false,
-      "direct_link_count": 1
-    },
-    {
-      "id": "bb37d4ee53bb",
-      "title": "탑텐 세일｜내일까지 10% 추가 할인·맥도날드 1,000원 커피, 1월 2일 혜택 5가지",
-      "summary": "2027년 1월 2일(토), 새해 첫 주말입니다. 오늘 오후 2시에 열리는 선착순 커피 쿠폰부터 내일(1월 3일) 끝나는 겨울 세일, 1월 20일까지 이어지는 간식 할인까지 오늘 챙길 다섯 가지를 한 줄씩 끊어 정리했습니다. ⏰ 한눈에 보는 마감 요약",
-      "published_at": "2027-01-02T09:56:04.296000+09:00",
-      "published_display": "01/02 09:56",
-      "source_type": "naver_blog",
-      "source_name": "네이버 블로그 · 찐찐이",
-      "source_url": "https://blog.naver.com/ww6747/224540185357",
-      "primary_url": "https://blog.naver.com/ww6747/224540185357",
-      "direct_form_urls": [],
-      "official_urls": [],
-      "has_direct_form": false,
-      "is_roundup": false,
-      "prizes": [
-        "커피 기프티콘 (1,000원)",
-        "치킨/피자/버거",
-        "카카오페이"
-      ],
-      "winner_count": "선착순 2,222명",
-      "reward_type": "first_come",
-      "reward_rank": 2,
-      "reward_label": "🏃 선착순 지급",
-      "deadline": "~1/3 (D-1)",
-      "days_left": 1,
-      "categories": [
-        "food_gifticon",
-        "cash_voucher",
-        "public_survey"
-      ],
-      "primary_category": "food_gifticon",
-      "required_info": [
-        "설문응답",
-        "퀴즈참여"
-      ],
-      "warnings": [
-        "SNS 확인"
-      ],
-      "simplicity_score": 63,
-      "simplicity_tier": "simple",
-      "simplicity_label": "👍 간단 참여 (설문·퀴즈)",
-      "quiz_hint": "",
-      "is_public_org": true,
-      "direct_link_count": 0
-    },
-    {
-      "id": "8d8d78ccd731",
-      "title": "1월 통신사 멤버십 혜택부터 포인트까지! 새해 쇼핑 체크리스트 5가지 📱",
-      "summary": "안녕하세요, 생쇼노트예요 😊 해가 바뀌면 괜히 기분도 새롭고, 장바구니도 슬슬 채우게 되죠!",
-      "published_at": "2027-01-02T11:11:44.679000+09:00",
-      "published_display": "01/02 11:11",
-      "source_type": "naver_blog",
-      "source_name": "네이버 블로그 · 생쇼노트",
-      "source_url": "https://blog.naver.com/salimcheck-/224540258354",
-      "primary_url": "https://blog.naver.com/salimcheck-/224540258354",
-      "direct_form_urls": [],
-      "official_urls": [],
-      "has_direct_form": false,
-      "is_roundup": false,
-      "prizes": [
-        "편의점 상품권",
-        "네이버페이",
-        "카카오페이",
-        "현금/포인트"
-      ],
-      "winner_count": "",
-      "reward_type": "first_come",
-      "reward_rank": 2,
-      "reward_label": "🏃 선착순 지급",
-      "deadline": "선착순 (조기마감 주의)",
-      "days_left": 2,
-      "categories": [
-        "food_gifticon",
-        "cash_voucher",
-        "public_survey"
-      ],
-      "primary_category": "food_gifticon",
-      "required_info": [
-        "단순 참여"
-      ],
-      "warnings": [],
-      "simplicity_score": 55,
-      "simplicity_tier": "simple",
-      "simplicity_label": "👍 간단 참여 (설문·퀴즈)",
-      "quiz_hint": "",
-      "is_public_org": true,
-      "direct_link_count": 0
-    },
-    {
-      "id": "182d9599c07e",
-      "title": "네이버 AI 버드(Bird) 초대 링크 공유, 가입하면 네이버페이 3,000원! 실사용 활용법 정리",
-      "summary": "요즘 주변에서 네이버가 새로 내놓은 AI 에이전트 '버드(Bird)' 이야기 많이 들리죠. 저도 써 보고 있는데, 물어보면 답만 해 주는 챗봇이랑은 결이 꽤 다르더라고요.",
-      "published_at": "2027-01-02T11:10:30.279000+09:00",
-      "published_display": "01/02 11:10",
-      "source_type": "naver_blog",
-      "source_name": "네이버 블로그 · 준이의 소소한 얘기",
-      "source_url": "https://blog.naver.com/bobo9803/224540257003",
-      "primary_url": "https://blog.naver.com/bobo9803/224540257003",
-      "direct_form_urls": [],
-      "official_urls": [],
-      "has_direct_form": false,
-      "is_roundup": false,
-      "prizes": [
-        "네이버페이 (3,000원)",
-        "현금/포인트"
-      ],
-      "winner_count": "10명",
-      "reward_type": "first_come",
-      "reward_rank": 2,
-      "reward_label": "🏃 선착순 지급",
-      "deadline": "~1/7 (D-5)",
-      "days_left": 5,
-      "categories": [
-        "cash_voucher",
-        "public_survey"
-      ],
-      "primary_category": "cash_voucher",
-      "required_info": [
-        "단순 참여"
-      ],
-      "warnings": [],
-      "simplicity_score": 55,
-      "simplicity_tier": "simple",
-      "simplicity_label": "👍 간단 참여 (설문·퀴즈)",
-      "quiz_hint": "",
-      "is_public_org": true,
-      "direct_link_count": 0
-    },
-    {
-      "id": "c66afdd833c1",
-      "title": "증권사 이벤트 2027년 1월 현금·ISA 혜택과 수수료 비교 차이는?",
-      "summary": "2027년 1월 2일 각 사 공식 페이지 확인 기준 증권사 이벤트 2027년 1월 주요 행사는 미래에셋증권 신규 현금 2만원(1월 1일~6월 30일) 과 하나증권·나무증권 중개형 ISA 혜택(1월 31일 마감) 중심으로 운영됩니다. 올해 1월 1일부터 거래금액 연동형 과당 경품 제한 기준이...",
-      "published_at": "2027-01-02T11:10:00+09:00",
-      "published_display": "01/02 11:10",
-      "source_type": "naver_blog",
-      "source_name": "네이버 블로그 · 공학박사 안박사",
-      "source_url": "https://blog.naver.com/ajkh624/224540022824",
-      "primary_url": "https://blog.naver.com/ajkh624/224540022824",
-      "direct_form_urls": [],
-      "official_urls": [
-        "https://www.fss.or.kr",
-        "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%A1%B0%EC%84%B8%ED%8A%B9%EB%A1%80%EC%A0%9C%ED%95%9C%EB%B2%95"
-      ],
-      "has_direct_form": false,
-      "is_roundup": false,
-      "prizes": [
-        "현금/포인트 (2만원)"
-      ],
-      "winner_count": "",
-      "reward_type": "first_come",
-      "reward_rank": 2,
-      "reward_label": "🏃 선착순 지급",
-      "deadline": "~1/16 (D-14)",
-      "days_left": 14,
-      "categories": [
-        "cash_voucher",
-        "public_survey"
-      ],
-      "primary_category": "cash_voucher",
-      "required_info": [
-        "단순 참여"
-      ],
-      "warnings": [],
-      "simplicity_score": 55,
-      "simplicity_tier": "simple",
-      "simplicity_label": "👍 간단 참여 (설문·퀴즈)",
-      "quiz_hint": "",
-      "is_public_org": true,
-      "direct_link_count": 2
-    },
-    {
-      "id": "4d4b1b04fd18",
-      "title": "네이버 버드 (Bird) 친구 초대 이벤트 | 초대 링크로 가입하면 둘 다 네이버페이 3,000원, 1월 7일까지",
-      "summary": "[공지] 네이버 버드 (Bird) 친구 초대 이벤트 | 초대 링크로 가입하면 둘 다 네이버페이 3,000원, 1월 7일까지 네이버 버드 초대 링크 · 가입하면 네이버페이 3,000원",
-      "published_at": "2027-01-02T11:21:32.011000+09:00",
-      "published_display": "01/02 11:21",
-      "source_type": "naver_blog",
-      "source_name": "네이버 블로그 · deepnitelog",
-      "source_url": "https://blog.naver.com/deepnitelog/224540268585",
-      "primary_url": "https://blog.naver.com/deepnitelog/224540268585",
-      "direct_form_urls": [],
-      "official_urls": [],
-      "has_direct_form": false,
-      "is_roundup": false,
-      "prizes": [
-        "네이버페이 (3,000원)",
-        "현금/포인트"
-      ],
-      "winner_count": "10명",
-      "reward_type": "first_come",
-      "reward_rank": 2,
-      "reward_label": "🏃 선착순 지급",
-      "deadline": "~1/7 (D-5)",
-      "days_left": 5,
-      "categories": [
-        "cash_voucher",
-        "public_survey"
-      ],
-      "primary_category": "cash_voucher",
-      "required_info": [
-        "이름·전화번호"
-      ],
-      "warnings": [
-        "앱/가입 확인필요"
-      ],
-      "simplicity_score": 41,
+      "simplicity_score": 47,
       "simplicity_tier": "check_needed",
       "simplicity_label": "🔎 참여조건 확인",
       "quiz_hint": "",
-      "is_public_org": true,
+      "is_public_org": false,
       "direct_link_count": 0
     },
     {
@@ -5324,37 +4272,91 @@
       "direct_link_count": 0
     },
     {
-      "id": "1ec9f4a2b20b",
-      "title": "1월 첫 주말 무료 공공기관 이벤트 3곳! 토스트•상품권•네이버페이 챙겨요",
-      "summary": "안녕하세요 여러분! 2027년 첫 주말 잘 보내고 계신가요? ㅎㅎ 새해부터 지갑은 지켜 주고 기분은 좋아지는 무료 공공기관 이벤트 3곳을 싹 모아 왔어요! 로그인 없이 3분이면 뚝딱이라 저도 바로 메모해 뒀답니다 ✨",
-      "published_at": "2027-01-02T11:22:17.370000+09:00",
-      "published_display": "01/02 11:22",
+      "id": "587da8bf3b3f",
+      "title": "2027년 1월 무로그인 이벤트 12곳 — 북토크 퀴즈부터 상품권·기프티콘까지 (마감 임박순)",
+      "summary": "안녕하세요, 하루 한 스푼의 하루예요. 2027년 새해가 밝은 지 이틀째인데, 1월에는 기프티콘과 상품권을 받을 수 있는 퀴즈·설문 이벤트가 12곳이나 열려 있어요. 모두 회원가입과 로그인 없이 참여할 수 있는 곳들로, 마감이 빠른 순서대로 정리해 봤어요. ■ 한눈에 보는 12곳 요약",
+      "published_at": "2027-01-02T12:30:51.252000+09:00",
+      "published_display": "01/02 12:30",
       "source_type": "naver_blog",
-      "source_name": "네이버 블로그 · 일상행복찾기",
-      "source_url": "https://blog.naver.com/shinwhdns2/224540269330",
-      "primary_url": "https://blog.naver.com/shinwhdns2/224540269330",
+      "source_name": "네이버 블로그 · 연탄구이",
+      "source_url": "https://blog.naver.com/legend44/224540337869",
+      "primary_url": "https://blog.naver.com/legend44/224540337869",
       "direct_form_urls": [
-        "https://forms.gle/gRteSJbaCrRS441fA",
+        "https://form.naver.com/response/8I47XfZa6qR",
+        "https://form.naver.com/response/3FwTbOpVay2",
+        "https://form.naver.com/response/JYEFNB3PWv4",
+        "https://form.naver.com/response/2y8v0Phch6a",
         "https://form.naver.com/response/CGHggrazAZM",
-        "https://docs.google.com/forms/d/e/1FAIpQLSdhf4ROobEDr8sOL6XPoiycMbUzkPrBm5qR-v3DNCbay_g-oQ/viewform"
+        "https://smore.im/form/Kcui5moPLN",
+        "https://form.naver.com/response/1MRbjaNBase",
+        "https://form.naver.com/response/KDYgEkmi1HF"
       ],
       "official_urls": [
-        "https://gwe.go.kr/promotion/bbs/view.do?bbsSn=58811&key=bTI0MTEyMjUyOTMwNjc%3D&refSn=30",
-        "https://gwe.go.kr/promotion/bbs/view.do?bbsSn=58811&#38;key=bTI0MTEyMjUyOTMwNjc%3D&#38;refSn=30"
+        "https://sv.nise.go.kr/AAABbq"
       ],
       "has_direct_form": true,
       "is_roundup": true,
       "prizes": [
-        "네이버페이 (1만원)",
+        "커피 기프티콘 (10만원)",
+        "네이버페이",
         "문화상품권",
-        "모바일 기프티콘"
+        "백화점/마트 상품권"
       ],
-      "winner_count": "60명",
+      "winner_count": "5명",
       "reward_type": "lottery",
       "reward_rank": 1,
       "reward_label": "🎲 추첨 지급",
       "deadline": "~1/3 (D-1)",
       "days_left": 1,
+      "categories": [
+        "food_gifticon",
+        "cash_voucher",
+        "public_survey"
+      ],
+      "primary_category": "cash_voucher",
+      "required_info": [
+        "무로그인",
+        "네이버폼",
+        "설문응답",
+        "퀴즈참여"
+      ],
+      "warnings": [],
+      "simplicity_score": 100,
+      "simplicity_tier": "ultra_simple",
+      "simplicity_label": "⚡ 초간단 (이름·번호/무로그인)",
+      "quiz_hint": "정답: 사랑 / 사랑편지(원제 Love Letter)",
+      "is_public_org": true,
+      "direct_link_count": 9
+    },
+    {
+      "id": "e915ccb20a70",
+      "title": "회원가입 없는 지자체·공공기관 경품 총정리",
+      "summary": "회원가입 없는 지자체·공공기관 경품 총정리 관련 썸네일 지자체와 공공기관이 여는 설문·퀴즈·국민투표 이벤트는 상업 프로모션보다 신뢰도가 높고, 웹폼·뉴스레터 제출형 이라면 별도 회원가입 없이 참여할 수 있는 경우가 많습니다. 다만 2027년 1월 에는 ‘비로그인 폼형’과 ‘플랫폼 회원 로그...",
+      "published_at": "2027-01-02T11:41:20.192000+09:00",
+      "published_display": "01/02 11:41",
+      "source_type": "naver_blog",
+      "source_name": "네이버 블로그 · JHK",
+      "source_url": "https://blog.naver.com/seegram/224540288985",
+      "primary_url": "https://naver.me/xjY0pWtD",
+      "direct_form_urls": [
+        "https://naver.me/xjY0pWtD"
+      ],
+      "official_urls": [
+        "https://silsuryung.com/events"
+      ],
+      "has_direct_form": true,
+      "is_roundup": false,
+      "prizes": [
+        "편의점 상품권 (3천원)",
+        "문화상품권",
+        "백화점/마트 상품권"
+      ],
+      "winner_count": "100명",
+      "reward_type": "lottery",
+      "reward_rank": 1,
+      "reward_label": "🎲 추첨 지급",
+      "deadline": "본문 확인",
+      "days_left": 30,
       "categories": [
         "food_gifticon",
         "cash_voucher",
@@ -5372,111 +4374,9 @@
       "simplicity_score": 100,
       "simplicity_tier": "ultra_simple",
       "simplicity_label": "⚡ 초간단 (이름·번호/무로그인)",
-      "quiz_hint": "정답: 팔달대교 일출 / 침산정 / 우리 북구 공공체육시설",
-      "is_public_org": true,
-      "direct_link_count": 5
-    },
-    {
-      "id": "e2b514f7a006",
-      "title": "1월 2일 무가입 무료 이벤트 5곳 모음 (네페 1만원 100명·투썸·커피 기프티콘·정답 공유)",
-      "summary": "안녕하세요 쮸린지입니다 ^^ 주말에도 커피값 아끼기 챌린지는 계속됩니다 ㅎㅎ",
-      "published_at": "2027-01-02T11:13:37.250000+09:00",
-      "published_display": "01/02 11:13",
-      "source_type": "naver_blog",
-      "source_name": "네이버 블로그 · 쮸린지",
-      "source_url": "https://blog.naver.com/jjulindsay/224540260362",
-      "primary_url": "https://blog.naver.com/jjulindsay/224540260362",
-      "direct_form_urls": [
-        "https://docs.google.com/forms/d/e/1FAIpQLSdhf4ROobEDr8sOL6XPoiycMbUzkPrBm5qR-v3DNCbay_g-oQ/viewform",
-        "https://form.naver.com/response/1MRbjaNBase",
-        "https://form.naver.com/response/KDYgEkmi1HF",
-        "https://docs.google.com/forms/d/e/1FAIpQLSeqSJrMEQHUXjHdTR4hPzPyRE4JadGm0YB6mY621lb_bD_yyQ/viewform"
-      ],
-      "official_urls": [
-        "https://airtransport.or.kr/SAF_quiz_event.html"
-      ],
-      "has_direct_form": true,
-      "is_roundup": true,
-      "prizes": [
-        "커피 기프티콘 (1만원)",
-        "네이버페이",
-        "모바일 기프티콘"
-      ],
-      "winner_count": "100명",
-      "reward_type": "lottery",
-      "reward_rank": 1,
-      "reward_label": "🎲 추첨 지급",
-      "deadline": "~1/3 (D-1)",
-      "days_left": 1,
-      "categories": [
-        "food_gifticon",
-        "cash_voucher",
-        "public_survey"
-      ],
-      "primary_category": "food_gifticon",
-      "required_info": [
-        "구글폼",
-        "이름·전화번호",
-        "퀴즈참여"
-      ],
-      "warnings": [],
-      "simplicity_score": 100,
-      "simplicity_tier": "ultra_simple",
-      "simplicity_label": "⚡ 초간단 (이름·번호/무로그인)",
       "quiz_hint": "",
       "is_public_org": true,
-      "direct_link_count": 5
-    },
-    {
-      "id": "a08c4227914e",
-      "title": "2027년 1월 무료 공공기관 이벤트·퀴즈 4선 (정답·마감일·발표일 총정리)",
-      "summary": "2027년 1월 2일 기준으로 지금 열려 있는 공공기관 무료 이벤트·퀴즈 4곳을 마감 빠른 순서로 모았습니다. 정답 보시고 바로 참여해 보세요. 1. 성북구 《성북소리》 2027년 1월호 독자퀴즈",
-      "published_at": "2027-01-02T11:04:12.322000+09:00",
-      "published_display": "01/02 11:04",
-      "source_type": "naver_blog",
-      "source_name": "네이버 블로그 · 얌얌",
-      "source_url": "https://blog.naver.com/fet45/224540250361",
-      "primary_url": "https://blog.naver.com/fet45/224540250361",
-      "direct_form_urls": [
-        "https://form.naver.com/response/GH9ltBBWh5l",
-        "https://form.naver.com/response/CGHggrazAZM",
-        "https://docs.google.com/forms/d/e/1FAIpQLSc62OGvC-7vGvK540F4ITuiWipXQTQXmqUhyZB22_aXVV0sNg/viewform",
-        "https://docs.google.com/forms/d/e/1FAIpQLSeqSJrMEQHUXjHdTR4hPzPyRE4JadGm0YB6mY621lb_bD_yyQ/viewform"
-      ],
-      "official_urls": [],
-      "has_direct_form": true,
-      "is_roundup": true,
-      "prizes": [
-        "문화상품권 (1만원)",
-        "모바일 기프티콘"
-      ],
-      "winner_count": "20명",
-      "reward_type": "lottery",
-      "reward_rank": 1,
-      "reward_label": "🎲 추첨 지급",
-      "deadline": "~1/10 (D-8)",
-      "days_left": 8,
-      "categories": [
-        "food_gifticon",
-        "cash_voucher",
-        "public_survey"
-      ],
-      "primary_category": "public_survey",
-      "required_info": [
-        "구글폼",
-        "이름·전화번호",
-        "설문응답",
-        "퀴즈참여"
-      ],
-      "warnings": [
-        "로그인 필요 가능"
-      ],
-      "simplicity_score": 100,
-      "simplicity_tier": "ultra_simple",
-      "simplicity_label": "⚡ 초간단 (이름·번호/무로그인)",
-      "quiz_hint": "- 정답: ③ 50% (청년 1인 가구가 '이웃천사 부동산' 지정 중개사무소에서 임대차계약 시 중개보수 50% 감경, 1월호 8면)",
-      "is_public_org": true,
-      "direct_link_count": 4
+      "direct_link_count": 2
     },
     {
       "id": "882e31100de1",
@@ -5695,56 +4595,6 @@
       "direct_link_count": 10
     },
     {
-      "id": "37600fdb74ee",
-      "title": "[오늘의 줍줍 #24] 최대 현금 8만 원부터 270명 추첨 경품까지! 새해 증권·무로그인 설문·다른그림 찾기 알짜 5선",
-      "summary": "안녕하세요, 기춘입니다! 새해 2일차 주말 아침, 가볍게 둘러보고 챙길 수 있는 알짜 혜택 5가지를 정리해 왔어요.",
-      "published_at": "2027-01-02T10:40:16.512000+09:00",
-      "published_display": "01/02 10:40",
-      "source_type": "naver_blog",
-      "source_name": "네이버 블로그 · 기춘이",
-      "source_url": "https://blog.naver.com/kichoon2da/224540226235",
-      "primary_url": "https://smore.im/form/Kcui5moPLN",
-      "direct_form_urls": [
-        "https://smore.im/form/Kcui5moPLN"
-      ],
-      "official_urls": [
-        "https://eventworld.co.kr/ulleung_winter?view=event"
-      ],
-      "has_direct_form": true,
-      "is_roundup": false,
-      "prizes": [
-        "스타벅스 (8만원)",
-        "커피 기프티콘",
-        "편의점 상품권",
-        "네이버페이"
-      ],
-      "winner_count": "270명",
-      "reward_type": "lottery",
-      "reward_rank": 1,
-      "reward_label": "🎲 추첨 지급",
-      "deadline": "본문 확인",
-      "days_left": 30,
-      "categories": [
-        "food_gifticon",
-        "cash_voucher",
-        "public_survey"
-      ],
-      "primary_category": "cash_voucher",
-      "required_info": [
-        "무로그인",
-        "간편 설문폼",
-        "이름·전화번호",
-        "설문응답"
-      ],
-      "warnings": [],
-      "simplicity_score": 100,
-      "simplicity_tier": "ultra_simple",
-      "simplicity_label": "⚡ 초간단 (이름·번호/무로그인)",
-      "quiz_hint": "",
-      "is_public_org": false,
-      "direct_link_count": 2
-    },
-    {
       "id": "7d88e372ff86",
       "title": "1월 2일 경품 총정리 | 국세청 커피 1만원 100명·서민금융진흥원 온누리 10만원, 1월 첫 주 마감 알짜",
       "summary": "새해 복 많이 받으세요. 하시는 일 모두 잘 될 겁니다! 신규 11건 + 1/4~1/8 알짜 정리",
@@ -5806,97 +4656,6 @@
       "quiz_hint": "",
       "is_public_org": true,
       "direct_link_count": 13
-    },
-    {
-      "id": "a7e929a9d764",
-      "title": "[1월 이벤트] 강원교육청·강원경찰청 청소년 도박 예방 퀴즈 · 네이버페이 1만원권 100명 (~1/3)",
-      "summary": "안녕하세요! 오늘도 놓치기 아까운 알짜 이벤트를 줍줍해 오는 '오늘도 줍줍 노트'입니다. 2027년 첫 주말, 새해 첫 퀴즈 이벤트로 시작해 볼까요? 강원특별자치도교육청과 강원경찰청이 청소년 도박 예방 웹드라마를 만들고 시청자 퀴즈 이벤트를 열었어요. 유튜브 '학끼오TV'에서 웹드라마를 본...",
-      "published_at": "2027-01-02T10:33:46.432000+09:00",
-      "published_display": "01/02 10:33",
-      "source_type": "naver_blog",
-      "source_name": "네이버 블로그 · 줍줍노트",
-      "source_url": "https://blog.naver.com/620solvane/224540220152",
-      "primary_url": "https://docs.google.com/forms/d/e/1FAIpQLSdhf4ROobEDr8sOL6XPoiycMbUzkPrBm5qR-v3DNCbay_g-oQ/viewform",
-      "direct_form_urls": [
-        "https://docs.google.com/forms/d/e/1FAIpQLSdhf4ROobEDr8sOL6XPoiycMbUzkPrBm5qR-v3DNCbay_g-oQ/viewform"
-      ],
-      "official_urls": [],
-      "has_direct_form": true,
-      "is_roundup": false,
-      "prizes": [
-        "네이버페이 (1만원)"
-      ],
-      "winner_count": "100명",
-      "reward_type": "lottery",
-      "reward_rank": 1,
-      "reward_label": "🎲 추첨 지급",
-      "deadline": "~1/3 (D-1)",
-      "days_left": 1,
-      "categories": [
-        "cash_voucher",
-        "public_survey"
-      ],
-      "primary_category": "cash_voucher",
-      "required_info": [
-        "구글폼",
-        "이름·전화번호",
-        "퀴즈참여"
-      ],
-      "warnings": [],
-      "simplicity_score": 100,
-      "simplicity_tier": "ultra_simple",
-      "simplicity_label": "⚡ 초간단 (이름·번호/무로그인)",
-      "quiz_hint": "▶ 시청자 퀴즈 정답 정리",
-      "is_public_org": true,
-      "direct_link_count": 1
-    },
-    {
-      "id": "3718daa88515",
-      "title": "무인증경품 무료경품 3선 | 커피 기프티콘·치킨 쌀먹",
-      "summary": "새해에도 부담 없이 참여할 수 있는 무인증 퀴즈 이벤트 3건을",
-      "published_at": "2027-01-02T10:24:29.308000+09:00",
-      "published_display": "01/02 10:24",
-      "source_type": "naver_blog",
-      "source_name": "네이버 블로그 · 내가팼쓰",
-      "source_url": "https://blog.naver.com/mox2k/224540211407",
-      "primary_url": "https://blog.naver.com/mox2k/224540211407",
-      "direct_form_urls": [
-        "https://form.naver.com/response/1MRbjaNBase",
-        "https://form.naver.com/response/KDYgEkmi1HF",
-        "https://form.naver.com/response/KZxPYLugA1F"
-      ],
-      "official_urls": [],
-      "has_direct_form": true,
-      "is_roundup": true,
-      "prizes": [
-        "커피 기프티콘 (1만원)",
-        "치킨/피자/버거",
-        "모바일 기프티콘"
-      ],
-      "winner_count": "10명",
-      "reward_type": "lottery",
-      "reward_rank": 1,
-      "reward_label": "🎲 추첨 지급",
-      "deadline": "~1/16 (D-14)",
-      "days_left": 14,
-      "categories": [
-        "food_gifticon",
-        "public_survey"
-      ],
-      "primary_category": "food_gifticon",
-      "required_info": [
-        "무로그인",
-        "네이버폼",
-        "이름·전화번호",
-        "퀴즈참여"
-      ],
-      "warnings": [],
-      "simplicity_score": 100,
-      "simplicity_tier": "ultra_simple",
-      "simplicity_label": "⚡ 초간단 (이름·번호/무로그인)",
-      "quiz_hint": "",
-      "is_public_org": true,
-      "direct_link_count": 3
     },
     {
       "id": "79ba5d137863",
@@ -6233,110 +4992,6 @@
       "direct_link_count": 13
     },
     {
-      "id": "c7d868723796",
-      "title": "26. 2027년 1·2월 마감 로그인 없는 웹진 퀴즈 2건 정답 (바이오세이프티·생물지기)",
-      "summary": "로그인 없이 참여할 수 있는 2027년 1·2월 마감 공공기관 웹진 퀴즈 2건을 소개한다. 한국바이오안전성정보센터 《바이오세이프티》 27권 6호(아메리카노 Tall 30명)와 국립생물자원관 통합소식지 《생물지기》 겨울호(컬쳐랜드 전국편의점금액권 2만 원권 15명), 두 곳 모두 무료. (2...",
-      "published_at": "2027-01-02T09:43:42.673000+09:00",
-      "published_display": "01/02 09:43",
-      "source_type": "naver_blog",
-      "source_name": "네이버 블로그 · 수정화",
-      "source_url": "https://blog.naver.com/tjddms0523_/224540174958",
-      "primary_url": "https://form.naver.com/response/LKLgrxNgNZs",
-      "direct_form_urls": [
-        "https://form.naver.com/response/LKLgrxNgNZs"
-      ],
-      "official_urls": [
-        "https://www.kbchwebzine.or.kr/272",
-        "https://www.kbchwebzine.or.kr/264"
-      ],
-      "has_direct_form": true,
-      "is_roundup": false,
-      "prizes": [
-        "커피 기프티콘 (2만원)",
-        "편의점 상품권",
-        "문화상품권",
-        "모바일 기프티콘"
-      ],
-      "winner_count": "30명",
-      "reward_type": "lottery",
-      "reward_rank": 1,
-      "reward_label": "🎲 추첨 지급",
-      "deadline": "~1/31 (D-29)",
-      "days_left": 29,
-      "categories": [
-        "food_gifticon",
-        "cash_voucher",
-        "public_survey"
-      ],
-      "primary_category": "food_gifticon",
-      "required_info": [
-        "무로그인",
-        "네이버폼",
-        "이름·전화번호",
-        "퀴즈참여"
-      ],
-      "warnings": [],
-      "simplicity_score": 100,
-      "simplicity_tier": "ultra_simple",
-      "simplicity_label": "⚡ 초간단 (이름·번호/무로그인)",
-      "quiz_hint": "정답: 카르타헤나의정서",
-      "is_public_org": true,
-      "direct_link_count": 3
-    },
-    {
-      "id": "c19977bb5cbd",
-      "title": "스탠바이미2에 배민 5만원까지… 총 719명 뿌리는 미친 무료 이벤트 5개",
-      "summary": "소소하게 3명·5명 뽑는 거 다 뺐습니다. LG 스탠바이미 2, 배민 5만 원권, 스타벅스 5만 원권, 투썸 200명처럼 체급 큰 것만 딱 5개 골랐어요.",
-      "published_at": "2027-01-02T09:30:00+09:00",
-      "published_display": "01/02 09:30",
-      "source_type": "naver_blog",
-      "source_name": "네이버 블로그 · 알짜줍줍",
-      "source_url": "https://blog.naver.com/robot_338/224540009293",
-      "primary_url": "https://blog.naver.com/robot_338/224540009293",
-      "direct_form_urls": [
-        "https://form.naver.com/response/KPHI7f3KADj",
-        "https://form.naver.com/response/FIwQ758h4Yt",
-        "https://form.naver.com/response/APdqZKtiNhC"
-      ],
-      "official_urls": [
-        "https://eventworld.co.kr/ulleung_winter?view=event"
-      ],
-      "has_direct_form": true,
-      "is_roundup": true,
-      "prizes": [
-        "스타벅스 (5만원)",
-        "커피 기프티콘",
-        "편의점 상품권",
-        "배달 상품권"
-      ],
-      "winner_count": "719명",
-      "reward_type": "lottery",
-      "reward_rank": 1,
-      "reward_label": "🎲 추첨 지급",
-      "deadline": "~1/5 (D-3)",
-      "days_left": 3,
-      "categories": [
-        "food_gifticon",
-        "cash_voucher",
-        "public_survey"
-      ],
-      "primary_category": "food_gifticon",
-      "required_info": [
-        "무로그인",
-        "구글폼",
-        "이름·전화번호",
-        "설문응답",
-        "퀴즈참여"
-      ],
-      "warnings": [],
-      "simplicity_score": 100,
-      "simplicity_tier": "ultra_simple",
-      "simplicity_label": "⚡ 초간단 (이름·번호/무로그인)",
-      "quiz_hint": "· 정답: 멀티 스프레이",
-      "is_public_org": true,
-      "direct_link_count": 4
-    },
-    {
       "id": "62599bf97be8",
       "title": "1월 초 마감 경품 이벤트 5건 모음 (1월 2일)",
       "summary": "1월 초에 마감되는 무료 경품 이벤트 5건을 마감 순으로 정리했습니다. [1] 강원특별자치도교육청·강원경찰청 청소년 도박 예방 웹드라마 시청자 퀴즈",
@@ -6385,61 +5040,6 @@
       "quiz_hint": "",
       "is_public_org": true,
       "direct_link_count": 3
-    },
-    {
-      "id": "63ad39944565",
-      "title": "[이벤트] 2027년 1월 무료 설문조사 7선 총정리! 로그인 없이 네페 1만원·스벅·도미노피자·스탠바이미 2 (총 307명)",
-      "summary": "2027년 1월 첫 주에 마감하는 로그인 없는 공공기관 무료 설문·퀴즈 이벤트 7곳을 마감 임박순으로 모았어요. 지난 1탄(무료 퀴즈 7선)과 겹치지 않는 새 목록이고, 참가비 0원에 이름·연락처만 적으면 끝나는 알짜만 골랐습니다. 특히 내일(1/3 일) 마감인 인천교통공사 스타벅스 1만...",
-      "published_at": "2027-01-02T09:22:08.170000+09:00",
-      "published_display": "01/02 09:22",
-      "source_type": "naver_blog",
-      "source_name": "네이버 블로그 · 꾸미부자",
-      "source_url": "https://blog.naver.com/ggumibuja/224540157237",
-      "primary_url": "https://blog.naver.com/ggumibuja/224540157237",
-      "direct_form_urls": [
-        "https://form.naver.com/response/3MpgPjaaFIb",
-        "https://naver.me/xhPp6ZQZ",
-        "https://form.naver.com/response/FJ79E5yC8NY",
-        "https://form.naver.com/response/j36IRASjSb",
-        "https://docs.google.com/forms/d/e/1FAIpQLSd3rbBoEpR9TrSgZz-jen6KpsFy11g1o3d9N9kP2i7AgmaAhw/viewform"
-      ],
-      "official_urls": [
-        "http://klidwz.or.kr/webzine/vol152/sub_4_5.html"
-      ],
-      "has_direct_form": true,
-      "is_roundup": true,
-      "prizes": [
-        "스타벅스 (1만원)",
-        "커피 기프티콘",
-        "치킨/피자/버거",
-        "네이버페이"
-      ],
-      "winner_count": "307명",
-      "reward_type": "lottery",
-      "reward_rank": 1,
-      "reward_label": "🎲 추첨 지급",
-      "deadline": "~1/3 (D-1)",
-      "days_left": 1,
-      "categories": [
-        "food_gifticon",
-        "cash_voucher",
-        "public_survey"
-      ],
-      "primary_category": "food_gifticon",
-      "required_info": [
-        "무로그인",
-        "구글폼",
-        "이름·전화번호",
-        "설문응답",
-        "퀴즈참여"
-      ],
-      "warnings": [],
-      "simplicity_score": 100,
-      "simplicity_tier": "ultra_simple",
-      "simplicity_label": "⚡ 초간단 (이름·번호/무로그인)",
-      "quiz_hint": "- 초성 정답: ㅇㅇㅈㅌㅇㅋㅍㄹ → 에이전틱 워크플로",
-      "is_public_org": true,
-      "direct_link_count": 6
     },
     {
       "id": "4e61d1e4a293",
@@ -6642,61 +5242,6 @@
       "direct_link_count": 3
     },
     {
-      "id": "4f5683bf1bfa",
-      "title": "이번 주말(1/2~1/3) 마감! 네이버페이·스타벅스 무료 이벤트 총정리",
-      "summary": "안녕하세요! 새해 첫 주말인 1월 2일 토요일이에요. 이번 주말(1/2~1/3) 안에 마감되는 무료 이벤트 중에서도 당첨 인원이 많거나, 로그인 없이 1분 안에 참여할 수 있는 알짜만 쏙쏙 골라 정리했어요.",
-      "published_at": "2027-01-02T07:52:39.084000+09:00",
-      "published_display": "01/02 07:52",
-      "source_type": "naver_blog",
-      "source_name": "네이버 블로그 · 빵빵덕엄마",
-      "source_url": "https://blog.naver.com/asdfzcqwe/224540097224",
-      "primary_url": "https://blog.naver.com/asdfzcqwe/224540097224",
-      "direct_form_urls": [
-        "https://naver.me/5bCHXwG0",
-        "https://form.naver.com/response/3MpgPjaaFIb",
-        "https://docs.google.com/forms/d/e/1FAIpQLSdSkvKzwvrY3O0rTYwO4cr0GV595I_cgC6MEWEx0QG-C82gPg/viewform",
-        "https://form.naver.com/response/JYEFNB3PWv4",
-        "https://form.naver.com/response/CGHggrazAZM",
-        "https://form.naver.com/response/JF5JNqldAvq"
-      ],
-      "official_urls": [
-        "https://www.airtransport.or.kr/SAF_quiz_event.html"
-      ],
-      "has_direct_form": true,
-      "is_roundup": true,
-      "prizes": [
-        "스타벅스 (10만원)",
-        "커피 기프티콘",
-        "배달 상품권",
-        "치킨/피자/버거"
-      ],
-      "winner_count": "1명",
-      "reward_type": "lottery",
-      "reward_rank": 1,
-      "reward_label": "🎲 추첨 지급",
-      "deadline": "~1/3 (D-1)",
-      "days_left": 1,
-      "categories": [
-        "food_gifticon",
-        "cash_voucher",
-        "public_survey"
-      ],
-      "primary_category": "cash_voucher",
-      "required_info": [
-        "무로그인",
-        "구글폼",
-        "설문응답",
-        "퀴즈참여"
-      ],
-      "warnings": [],
-      "simplicity_score": 100,
-      "simplicity_tier": "ultra_simple",
-      "simplicity_label": "⚡ 초간단 (이름·번호/무로그인)",
-      "quiz_hint": "- 정답: 2029년",
-      "is_public_org": true,
-      "direct_link_count": 7
-    },
-    {
       "id": "2fa8764b82ac",
       "title": "[2027-01-02] 오늘의 앱테크 퀴즈 정답 20선 & 무료 기프티콘·금융 이벤트 총정리",
       "summary": "※ 앱·계정·시간대에 따라 문제와 보상이 바뀔 수 있으며, 이벤트는 조기 마감될 수 있습니다. 참여 전 앱 화면 문장과 초성을 다시 한 번 확인해 주세요. 오늘의 앱테크 퀴즈 정답은 2027년 1월 2일 토요일 오전 9시 기준으로 20개이며, 무료 기프티콘·간편 응모 12건 중 가장 빠른...",
@@ -6737,52 +5282,6 @@
       "simplicity_tier": "ultra_simple",
       "simplicity_label": "⚡ 초간단 (이름·번호/무로그인)",
       "quiz_hint": "[2027-01-02] 오늘의 앱테크 퀴즈 정답 20선 & 무료 기프티콘·금융 이벤트 총정리",
-      "is_public_org": true,
-      "direct_link_count": 0
-    },
-    {
-      "id": "fdf3c9fbfba6",
-      "title": "[1월 2일] 새해 첫 주말 무료 경품·설문·퀴즈 6선 총정리 (정답 포함·총 290명)",
-      "summary": "새해 첫 주말 무료 경품·설문·퀴즈 6선 (총 290명 추첨!) 내일(1/3) 바로 마감되는 2건부터 먼저 챙기세요.",
-      "published_at": "2027-01-02T11:04:39.454000+09:00",
-      "published_display": "01/02 11:04",
-      "source_type": "naver_blog",
-      "source_name": "네이버 블로그 · 와구와구독버섯",
-      "source_url": "https://blog.naver.com/della666/224540250813",
-      "primary_url": "https://blog.naver.com/della666/224540250813",
-      "direct_form_urls": [],
-      "official_urls": [],
-      "has_direct_form": false,
-      "is_roundup": false,
-      "prizes": [
-        "스타벅스 (1만원)",
-        "네이버페이",
-        "문화상품권",
-        "모바일 기프티콘"
-      ],
-      "winner_count": "290명",
-      "reward_type": "lottery",
-      "reward_rank": 1,
-      "reward_label": "🎲 추첨 지급",
-      "deadline": "~1/3 (D-1)",
-      "days_left": 1,
-      "categories": [
-        "food_gifticon",
-        "cash_voucher",
-        "public_survey"
-      ],
-      "primary_category": "food_gifticon",
-      "required_info": [
-        "무로그인",
-        "구글폼",
-        "설문응답",
-        "퀴즈참여"
-      ],
-      "warnings": [],
-      "simplicity_score": 100,
-      "simplicity_tier": "ultra_simple",
-      "simplicity_label": "⚡ 초간단 (이름·번호/무로그인)",
-      "quiz_hint": "네이버페이 1만 원권 100명 · 정답: 300만 원 / 꽁머니 / 1336",
       "is_public_org": true,
       "direct_link_count": 0
     },
@@ -6884,77 +5383,37 @@
       "direct_link_count": 4
     },
     {
-      "id": "d1a4e5e8b236",
-      "title": "2027 삼성전자 세일페스타(삼세페) 총정리: 1월 1일~2월 15일, 23개 품목·최대 700만 포인트, 1월 31일 전에 챙길 혜택",
-      "summary": "안녕하세요, 바비쌤입니다. 2027년 새해 첫날부터 삼성전자의 연초 최대 할인 행사인 '2027 삼성전자 세일페스타(이하 삼세페)'가 시작됐어요. 기간은 1월 1일부터 2월 15일까지 46일이고, 올해로 7회째예요. 그런데 막상 행사 페이지를 열어 보면 '최대 700만 원', '최대 10%...",
-      "published_at": "2027-01-02T11:07:18.373000+09:00",
-      "published_display": "01/02 11:07",
+      "id": "4593a4e39e33",
+      "title": "[1/3 마감] 내일 마감 설문조사·기프티콘 이벤트 총 37건 | 네이버페이·스타벅스·신세계",
+      "summary": "주말 잘 보내고 계세요? 🐹 1월 3일 마감 총 37건, 네이버페이·스타벅스부터 신세계 10만원까지 모아왔어요. 레미탈 5주년 | 스타벅스 아메리카노 100명 · 발표 1/6",
+      "published_at": "2027-01-02T12:39:52.508000+09:00",
+      "published_display": "01/02 12:39",
       "source_type": "naver_blog",
-      "source_name": "네이버 블로그 · 바비쌤",
-      "source_url": "https://blog.naver.com/babiessam/224540253630",
-      "primary_url": "https://blog.naver.com/babiessam/224540253630",
+      "source_name": "네이버 블로그 · 줍줍햄",
+      "source_url": "https://blog.naver.com/lhh0535/224540346252",
+      "primary_url": "https://blog.naver.com/lhh0535/224540346252",
       "direct_form_urls": [
-        "https://naver.me/xpjtgsVU",
-        "https://naver.me/IGsBrU2Z",
-        "https://naver.me/FrijITkA",
-        "https://naver.me/xiLYPprv",
-        "https://naver.me/5WUFn2Za",
-        "https://naver.me/xcgQOlhJ",
-        "https://naver.me/FZoDlG7r",
-        "https://naver.me/FpwECXl9"
+        "https://docs.google.com/forms/d/e/1FAIpQLSexYEPikhLbbbAys4K_UfFzZ0Aefb_NIMwJ9pQpbVC2iDSvAQ/viewform",
+        "https://docs.google.com/forms/d/e/1FAIpQLSdaCAXyKA2BvMqnRSKlBx0b3Fo3qYx_1ETYE4bHqUPlf912Pg/viewform",
+        "https://docs.google.com/forms/d/e/1FAIpQLSf3nDf6ACqm6jqu53Ks9aaWD7UXipdH8ZV5La5iOVnMpj0t8Q/viewform",
+        "https://form.naver.com/response/7T2c2PxVMZO",
+        "https://forms.gle/MQduWWP1brZmEHpk7",
+        "https://form.naver.com/response/E9NExldfGMy",
+        "https://docs.google.com/forms/d/e/1FAIpQLSdhf4ROobEDr8sOL6XPoiycMbUzkPrBm5qR-v3DNCbay_g-oQ/viewform",
+        "https://form.naver.com/response/3MpgPjaaFIb"
       ],
-      "official_urls": [],
+      "official_urls": [
+        "https://www.daegu.go.kr/front/quiz/responseQuiz.do?round=385"
+      ],
       "has_direct_form": true,
       "is_roundup": true,
       "prizes": [
-        "현금/포인트 (00만원)"
+        "스타벅스 (10만원)",
+        "커피 기프티콘",
+        "치킨/피자/버거",
+        "네이버페이"
       ],
-      "winner_count": "",
-      "reward_type": "lottery",
-      "reward_rank": 1,
-      "reward_label": "🎲 추첨 지급",
-      "deadline": "~1/31 (D-29)",
-      "days_left": 29,
-      "categories": [
-        "food_gifticon",
-        "cash_voucher"
-      ],
-      "primary_category": "food_gifticon",
-      "required_info": [
-        "네이버폼",
-        "이름·전화번호"
-      ],
-      "warnings": [],
-      "simplicity_score": 83,
-      "simplicity_tier": "ultra_simple",
-      "simplicity_label": "⚡ 초간단 (이름·번호/무로그인)",
-      "quiz_hint": "",
-      "is_public_org": false,
-      "direct_link_count": 8
-    },
-    {
-      "id": "d1719071844c",
-      "title": "내일 1/3 마감 기프티콘 6개 총 288명, 조건까지 정리 (뮤즈피클)",
-      "summary": "내일 1/3 마감 기프티콘 6개, 총 288명입니다. 참여 방식부터 확인하세요. 기간 ~2027-01-03, 발표 1/6",
-      "published_at": "2027-01-02T09:17:19.680000+09:00",
-      "published_display": "01/02 09:17",
-      "source_type": "naver_blog",
-      "source_name": "네이버 블로그 · kyoungh0830",
-      "source_url": "https://blog.naver.com/kyoungh0830/224540153418",
-      "primary_url": "https://form.naver.com/response/5cNedgcI6rg",
-      "direct_form_urls": [
-        "https://form.naver.com/response/5cNedgcI6rg"
-      ],
-      "official_urls": [],
-      "has_direct_form": true,
-      "is_roundup": false,
-      "prizes": [
-        "커피 기프티콘 (1만원)",
-        "네이버페이",
-        "백화점/마트 상품권",
-        "모바일 기프티콘"
-      ],
-      "winner_count": "288명",
+      "winner_count": "100명",
       "reward_type": "lottery",
       "reward_rank": 1,
       "reward_label": "🎲 추첨 지급",
@@ -6965,21 +5424,21 @@
         "cash_voucher",
         "public_survey"
       ],
-      "primary_category": "food_gifticon",
+      "primary_category": "cash_voucher",
       "required_info": [
-        "네이버폼",
+        "구글폼",
         "설문응답",
         "퀴즈참여"
       ],
       "warnings": [
-        "SNS 미션 포함"
+        "SNS 확인"
       ],
-      "simplicity_score": 83,
-      "simplicity_tier": "simple",
-      "simplicity_label": "👍 간단 참여 (설문·퀴즈)",
-      "quiz_hint": "",
+      "simplicity_score": 95,
+      "simplicity_tier": "ultra_simple",
+      "simplicity_label": "⚡ 초간단 (이름·번호/무로그인)",
+      "quiz_hint": "할 일: 퀴즈 제출 (정답: 에이전틱 워크플로)",
       "is_public_org": true,
-      "direct_link_count": 1
+      "direct_link_count": 9
     },
     {
       "id": "1202414d71c5",
@@ -7074,28 +5533,36 @@
       "direct_link_count": 0
     },
     {
-      "id": "19b1919368ec",
-      "title": "\"명령어 치면 돈 번다는 'AI 쌀먹' 부업\"… 따라 했다가 포인트 몰수·계정 정지되는 이유 (2027 팩트체크)",
-      "summary": "2027년 1월 2일 기준, SNS에서 '명령어 한 줄로 용돈 번다'며 공유되는 이른바 'AI 쌀먹' 부업은 설문조사·경품 이벤트 응모를 AI 비서에게 대신 맡기는 방식이에요. 그런데 설문조사 플랫폼들은 이미 AI 대리 응답을 약관으로 금지하고 나섰어요. 두잇서베이는 2026년 12월 14...",
-      "published_at": "2027-01-02T08:50:02.525000+09:00",
-      "published_display": "01/02 08:50",
+      "id": "e37c41db7356",
+      "title": "💎 조건은 조금, 경품은 큼 — 새해 첫 주말 골라 담은 탑5",
+      "summary": "2027년 새해 첫 토요일, 오늘은 규모가 남다른 알짜 경품 다섯 개를 묶어 왔어요. 조금씩 손이 가거나 로그인·공유 조건이 있는 대신 신세계 30만 원권부터 토익 응시권, 메가커피 소금빵세트까지 당첨 규모가 훨씬 큼직합니다.",
+      "published_at": "2027-01-02T11:54:45.620000+09:00",
+      "published_display": "01/02 11:54",
       "source_type": "naver_blog",
-      "source_name": "네이버 블로그 · 꿀팁노트",
-      "source_url": "https://blog.naver.com/gksl5127/224540132154",
-      "primary_url": "https://blog.naver.com/gksl5127/224540132154",
+      "source_name": "네이버 블로그 · 용파파",
+      "source_url": "https://blog.naver.com/98violet_yj/224540302807",
+      "primary_url": "https://blog.naver.com/98violet_yj/224540302807",
       "direct_form_urls": [],
-      "official_urls": [],
+      "official_urls": [
+        "https://www-stage.gasapp.co.kr/event/mydataOpenAlarm",
+        "https://eventmoa.net/event/25463",
+        "https://modu.go.kr/front/otherPlatform/otherPlatformViewPage.do?menu_id=512&similar_propse_id=240203",
+        "https://modu.go.kr/front/otherPlatform/otherPlatformViewPage.do?menu_id=512&#38;similar_propse_id=240203"
+      ],
       "has_direct_form": false,
       "is_roundup": false,
       "prizes": [
-        "현금/포인트 (25만원)"
+        "커피 기프티콘 (30만원)",
+        "치킨/피자/버거",
+        "네이버페이",
+        "백화점/마트 상품권"
       ],
-      "winner_count": "60명",
+      "winner_count": "3명",
       "reward_type": "lottery",
       "reward_rank": 1,
       "reward_label": "🎲 추첨 지급",
-      "deadline": "본문 확인",
-      "days_left": 30,
+      "deadline": "~1/7 (D-5)",
+      "days_left": 5,
       "categories": [
         "food_gifticon",
         "cash_voucher",
@@ -7106,276 +5573,15 @@
         "이름·전화번호",
         "설문응답"
       ],
-      "warnings": [],
-      "simplicity_score": 71,
-      "simplicity_tier": "ultra_simple",
-      "simplicity_label": "⚡ 초간단 (이름·번호/무로그인)",
-      "quiz_hint": "",
-      "is_public_org": true,
-      "direct_link_count": 0
-    },
-    {
-      "id": "27c769637a7d",
-      "title": "[즉석당첨] DB손해보험 2027 새해 이벤트 총정리｜신세계·올리브영·네이버페이·커피 등 총 7,280명!",
-      "summary": "안녕하세요, 매일의 작은 혜택을 싹둑 모아 드리는 깎아냥이에요! 새해 시작부터 엄청난 즉석당첨 이벤트가 열렸어요.",
-      "published_at": "2027-01-02T11:21:20.386000+09:00",
-      "published_display": "01/02 11:21",
-      "source_type": "naver_blog",
-      "source_name": "네이버 블로그 · 깎아냥",
-      "source_url": "https://blog.naver.com/kkakkanyang_kr/224540268374",
-      "primary_url": "https://blog.naver.com/kkakkanyang_kr/224540268374",
-      "direct_form_urls": [],
-      "official_urls": [
-        "https://dbins-promy.com/event202701"
-      ],
-      "has_direct_form": false,
-      "is_roundup": false,
-      "prizes": [
-        "커피 기프티콘 (3만원)",
-        "편의점 상품권",
-        "배달 상품권",
-        "네이버페이"
-      ],
-      "winner_count": "7,280명",
-      "reward_type": "lottery",
-      "reward_rank": 1,
-      "reward_label": "🎲 추첨 지급",
-      "deadline": "본문 확인",
-      "days_left": 30,
-      "categories": [
-        "food_gifticon",
-        "cash_voucher"
-      ],
-      "primary_category": "cash_voucher",
-      "required_info": [
-        "이름·전화번호",
-        "퀴즈참여"
-      ],
-      "warnings": [],
-      "simplicity_score": 61,
-      "simplicity_tier": "simple",
-      "simplicity_label": "👍 간단 참여 (설문·퀴즈)",
-      "quiz_hint": "",
-      "is_public_org": false,
-      "direct_link_count": 1
-    },
-    {
-      "id": "788567d74648",
-      "title": "2027년 1월 네이버페이 포인트 이벤트 5가지 | 최대 2만원, 총 480명 경품 모음",
-      "summary": "새해부터 네이버페이 포인트를 모으고 계신 분들께 추천하는 무료 이벤트 5가지를 정리했어요. 국방부, 현대자동차그룹, 식약처 등에서 진행하는 이벤트로, 총 480명에게 510만원 상당의 네이버페이 상품권이 지급될 예정이에요. 댓글이나 설문조사로 참여할 수 있으니 마음에 드는 이벤트부터 도전해...",
-      "published_at": "2027-01-02T11:06:40.280000+09:00",
-      "published_display": "01/02 11:06",
-      "source_type": "naver_blog",
-      "source_name": "네이버 블로그 · 밑줄 긋는 지윤",
-      "source_url": "https://blog.naver.com/todayjupjup-/224540252947",
-      "primary_url": "https://blog.naver.com/todayjupjup-/224540252947",
-      "direct_form_urls": [],
-      "official_urls": [],
-      "has_direct_form": false,
-      "is_roundup": false,
-      "prizes": [
-        "스타벅스 (2만원)",
-        "커피 기프티콘",
-        "네이버페이",
-        "현금/포인트"
-      ],
-      "winner_count": "480명",
-      "reward_type": "lottery",
-      "reward_rank": 1,
-      "reward_label": "🎲 추첨 지급",
-      "deadline": "~1/6 (D-4)",
-      "days_left": 4,
-      "categories": [
-        "food_gifticon",
-        "cash_voucher",
-        "public_survey"
-      ],
-      "primary_category": "cash_voucher",
-      "required_info": [
-        "네이버폼",
-        "설문응답",
-        "퀴즈참여"
-      ],
-      "warnings": [
-        "로그인 필요 가능",
-        "SNS 확인"
-      ],
-      "simplicity_score": 61,
-      "simplicity_tier": "simple",
-      "simplicity_label": "👍 간단 참여 (설문·퀴즈)",
-      "quiz_hint": "",
-      "is_public_org": true,
-      "direct_link_count": 0
-    },
-    {
-      "id": "958dfa159eb0",
-      "title": "토스 코카콜라 이벤트 참여 방법과 쿠폰 사용 조건 정리",
-      "summary": "토스 코카콜라 이벤트는 토스 앱에서 참여해 코카콜라 기프티콘을 받는 이벤트예요. 2026년 9월에 공유된 안내 기준으로 혜택은 2,200원 상당 금액권이고, 기간은 소진 시까지, 당첨자 발표는 즉시로 적혀 있어요.",
-      "published_at": "2027-01-02T10:00:00+09:00",
-      "published_display": "01/02 10:00",
-      "source_type": "naver_blog",
-      "source_name": "네이버 블로그 · dmssud0228",
-      "source_url": "https://blog.naver.com/dmssud0228/224540166228",
-      "primary_url": "https://blog.naver.com/dmssud0228/224540166228",
-      "direct_form_urls": [],
-      "official_urls": [],
-      "has_direct_form": false,
-      "is_roundup": false,
-      "prizes": [
-        "편의점 상품권 (2,200원)",
-        "모바일 기프티콘"
-      ],
-      "winner_count": "",
-      "reward_type": "lottery",
-      "reward_rank": 1,
-      "reward_label": "🎲 추첨 지급",
-      "deadline": "본문 확인",
-      "days_left": 30,
-      "categories": [
-        "food_gifticon"
-      ],
-      "primary_category": "food_gifticon",
-      "required_info": [
-        "이름·전화번호",
-        "퀴즈참여"
-      ],
-      "warnings": [],
-      "simplicity_score": 61,
-      "simplicity_tier": "simple",
-      "simplicity_label": "👍 간단 참여 (설문·퀴즈)",
-      "quiz_hint": "",
-      "is_public_org": false,
-      "direct_link_count": 0
-    },
-    {
-      "id": "19478a62318d",
-      "title": "2027년 1월 겨울 축제 환급·반값 기차여행 실전 총정리｜산천어 25,000원→15,000원 환급·제천 시티패스 2만 원·코레일 50% 쿠폰",
-      "summary": "작성 기준일: 2027년 1월 2일(토) 화천군·재단법인 나라(2027 산천어축제 운영 방안 12월 14일·이사회 12월 31일·2TM 예매 공지), 평창송어축제 공식 누리집(일정 변경 12월 18일·요금표·예약 안내), 홍천군·홍천문화재단(홍천축제 포털 이용안내·홍천군 보도자료 12월 2...",
-      "published_at": "2027-01-02T11:08:11.411000+09:00",
-      "published_display": "01/02 11:08",
-      "source_type": "naver_blog",
-      "source_name": "네이버 블로그 · 노구라수달",
-      "source_url": "https://blog.naver.com/yunsky1004-/224540254586",
-      "primary_url": "https://blog.naver.com/yunsky1004-/224540254586",
-      "direct_form_urls": [],
-      "official_urls": [
-        "https://kq.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=02a1c2ab-bce7-404a-9c8f-4eb4ac69acb3",
-        "https://festival700.or.kr/",
-        "https://kq.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=f9d169f7-f976-42b3-a0f4-55a5e3bc0aa7",
-        "https://www.hongcheon.go.kr/tour/selectBbsNttView.do?bbsNo=165&key=2044&nttNo=148043&pageIndex=1&searchCnd=all&searchCtgry=&searchKrwd=",
-        "https://www.hongcheon.go.kr/tour/selectBbsNttView.do?bbsNo=165&#38;key=2044&#38;nttNo=148043&#38;pageIndex=1&#38;searchCnd=all&#38;searchCtgry=&#38;searchKrwd="
-      ],
-      "has_direct_form": false,
-      "is_roundup": false,
-      "prizes": [
-        "현금/포인트 (25,000원)",
-        "모바일 기프티콘"
-      ],
-      "winner_count": "",
-      "reward_type": "lottery",
-      "reward_rank": 1,
-      "reward_label": "🎲 추첨 지급",
-      "deadline": "~1/3 (D-1)",
-      "days_left": 1,
-      "categories": [
-        "food_gifticon",
-        "cash_voucher",
-        "public_survey"
-      ],
-      "primary_category": "food_gifticon",
-      "required_info": [
-        "단순 참여"
-      ],
-      "warnings": [],
-      "simplicity_score": 55,
-      "simplicity_tier": "simple",
-      "simplicity_label": "👍 간단 참여 (설문·퀴즈)",
-      "quiz_hint": "",
-      "is_public_org": true,
-      "direct_link_count": 5
-    },
-    {
-      "id": "1db19a35aae7",
-      "title": "2027년 1월 2일 오늘의 이벤트 총정리! 네이버페이·기프티콘·SNS 경품 이벤트 및 토스·모니모·캐시워크·카카오뱅크 AI 이모지·카카오페이·H.Point 퀴즈 정답",
-      "summary": "2027년 1월 2일 토요일, 새해 첫 주말에도 놓치면 아쉬운 앱테크 퀴즈 정답과 다양한 경품 이벤트 정보를 준비했습니다. 특히 토스 두근두근 1등 찍기, 모니모 모니스쿨, 캐시워크 돈버는퀴즈, 카카오뱅크 AI 이모지, H.Point, KB Pay, 신한 쏠퀴즈 등 오늘 출제된 문제와 정답...",
-      "published_at": "2027-01-02T10:55:44.534000+09:00",
-      "published_display": "01/02 10:55",
-      "source_type": "naver_blog",
-      "source_name": "네이버 블로그 · 나라라",
-      "source_url": "https://blog.naver.com/narara20000/224540241389",
-      "primary_url": "https://blog.naver.com/narara20000/224540241389",
-      "direct_form_urls": [],
-      "official_urls": [],
-      "has_direct_form": false,
-      "is_roundup": false,
-      "prizes": [
-        "스타벅스",
-        "편의점 상품권",
-        "네이버페이",
-        "카카오페이"
-      ],
-      "winner_count": "",
-      "reward_type": "lottery",
-      "reward_rank": 1,
-      "reward_label": "🎲 추첨 지급",
-      "deadline": "~1/10 (D-8)",
-      "days_left": 8,
-      "categories": [
-        "food_gifticon",
-        "cash_voucher",
-        "public_survey"
-      ],
-      "primary_category": "cash_voucher",
-      "required_info": [
-        "퀴즈참여"
-      ],
       "warnings": [
         "SNS 확인"
       ],
-      "simplicity_score": 55,
-      "simplicity_tier": "simple",
-      "simplicity_label": "👍 간단 참여 (설문·퀴즈)",
-      "quiz_hint": "2027년 1월 2일 토요일, 새해 첫 주말에도 놓치면 아쉬운 앱테크 퀴즈 정답과 다양한 경품 이벤트 정보를 준비했습니다.",
-      "is_public_org": true,
-      "direct_link_count": 0
-    },
-    {
-      "id": "b9877bd37348",
-      "title": "용산 아이파크몰 말랑페스타: 아이 입장 조건·현장 대기 및 결제 방법",
-      "summary": "말랑이만 모은 행사가 따로 열린다는 걸 보고 요즘 말랑이 유행이 진짜 크구나 싶었어요ㅎㅎ 저도 예전에 슬라임이 유행할 때 몇 개 사봤는데, 왜 사는지 실감했던 적이 있어서 그 생각이 나더라구요ㅋㅋㅋㅋ",
-      "published_at": "2027-01-02T11:30:00+09:00",
-      "published_display": "01/02 11:30",
-      "source_type": "naver_blog",
-      "source_name": "네이버 블로그 · 김멜론",
-      "source_url": "https://blog.naver.com/kim-melon/224539939468",
-      "primary_url": "https://blog.naver.com/kim-melon/224539939468",
-      "direct_form_urls": [],
-      "official_urls": [],
-      "has_direct_form": false,
-      "is_roundup": false,
-      "prizes": [
-        "경품 9,900원"
-      ],
-      "winner_count": "",
-      "reward_type": "lottery",
-      "reward_rank": 1,
-      "reward_label": "🎲 추첨 지급",
-      "deadline": "~1/7 (D-5)",
-      "days_left": 5,
-      "categories": [
-        "cash_voucher"
-      ],
-      "primary_category": "cash_voucher",
-      "required_info": [
-        "이름·전화번호"
-      ],
-      "warnings": [],
-      "simplicity_score": 53,
+      "simplicity_score": 63,
       "simplicity_tier": "simple",
       "simplicity_label": "👍 간단 참여 (설문·퀴즈)",
       "quiz_hint": "",
-      "is_public_org": false,
-      "direct_link_count": 0
+      "is_public_org": true,
+      "direct_link_count": 4
     },
     {
       "id": "7db3db66f1a4",
@@ -7625,10 +5831,95 @@
       "quiz_hint": "",
       "is_public_org": false,
       "direct_link_count": 0
+    },
+    {
+      "id": "9ea506a60ce0",
+      "title": "1월 앱테크 총정리 | 삼성증권 ISA 상품권 1만원·대신증권 퀴즈 추첨, 29·31일 마감",
+      "summary": "1월 앱테크 총정리 | 삼성증권 ISA 상품권 1만원·대신증권 퀴즈 추첨, 29·31일 마감 티스토리",
+      "published_at": "2027-01-02T12:00:30+09:00",
+      "published_display": "01/02 12:00",
+      "source_type": "google_news",
+      "source_name": "뉴스 · 티스토리",
+      "source_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1CSk5Ka3FhVXZMUXhzYkxzcU9VMUx3RU5DMlBDbVE5bHZoVlhUdVo0RVlLWjkzaEZQblN2YUc1NnlKTFVqZUNkMg?oc=5",
+      "primary_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1CSk5Ka3FhVXZMUXhzYkxzcU9VMUx3RU5DMlBDbVE5bHZoVlhUdVo0RVlLWjkzaEZQblN2YUc1NnlKTFVqZUNkMg?oc=5",
+      "direct_form_urls": [],
+      "official_urls": [],
+      "has_direct_form": false,
+      "is_roundup": false,
+      "prizes": [
+        "경품 1만원"
+      ],
+      "winner_count": "",
+      "reward_type": "lottery",
+      "reward_rank": 1,
+      "reward_label": "🎲 추첨 지급",
+      "deadline": "본문 확인",
+      "days_left": 30,
+      "categories": [
+        "cash_voucher"
+      ],
+      "primary_category": "cash_voucher",
+      "required_info": [
+        "퀴즈참여"
+      ],
+      "warnings": [],
+      "simplicity_score": 43,
+      "simplicity_tier": "check_needed",
+      "simplicity_label": "🔎 참여조건 확인",
+      "quiz_hint": "",
+      "is_public_org": false,
+      "direct_link_count": 0
+    },
+    {
+      "id": "d0730cb0c609",
+      "title": "무료 경품 이벤트, 이제 직접 안 찾습니다 (새벽 4시 자동 정리 + 미니앱 후기)",
+      "summary": "안녕하세요, 누워서AI입니다. 살다 보면 커피 쿠폰이나 네이버페이 주는 무료 설문·퀴즈 이벤트가 꽤 많잖아요.",
+      "published_at": "2027-01-02T12:30:15.115000+09:00",
+      "published_display": "01/02 12:30",
+      "source_type": "naver_blog",
+      "source_name": "네이버 블로그 · 누워서AI",
+      "source_url": "https://blog.naver.com/my_ai_log/224540337368",
+      "primary_url": "https://blog.naver.com/my_ai_log/224540337368",
+      "direct_form_urls": [],
+      "official_urls": [],
+      "has_direct_form": false,
+      "is_roundup": false,
+      "prizes": [
+        "커피 기프티콘",
+        "네이버페이",
+        "현금/포인트",
+        "모바일 기프티콘"
+      ],
+      "winner_count": "전원 증정",
+      "reward_type": "lottery",
+      "reward_rank": 1,
+      "reward_label": "🎲 추첨 지급",
+      "deadline": "본문 확인",
+      "days_left": 30,
+      "categories": [
+        "food_gifticon",
+        "cash_voucher",
+        "public_survey"
+      ],
+      "primary_category": "food_gifticon",
+      "required_info": [
+        "설문응답",
+        "퀴즈참여"
+      ],
+      "warnings": [
+        "로그인 필요 가능",
+        "SNS 미션 포함"
+      ],
+      "simplicity_score": 39,
+      "simplicity_tier": "check_needed",
+      "simplicity_label": "🔎 참여조건 확인",
+      "quiz_hint": "블로그랑 카페 돌아다니며 찾고, 마감일 체크하고, 퀴즈 정답 찾아 넣고, 응모했는지 헷갈리고…",
+      "is_public_org": false,
+      "direct_link_count": 0
     }
   ],
   "meta": {
-    "sources_scanned": 230,
-    "elapsed_seconds": 35.57
+    "sources_scanned": 193,
+    "elapsed_seconds": 23.06
   }
 }
